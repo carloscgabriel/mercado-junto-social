@@ -1,0 +1,1026 @@
+{
+ "V1_15": {
+  "sections": [
+   {
+    "caption": "A Ana e o Pedro usam\na mesma lista",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_15_0_0",
+      "frames": 117,
+      "taps": [],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "Em casa, a Ana põe\nmilho na lista…",
+    "sub": "",
+    "actor": "an",
+    "parts": [
+     {
+      "src": "V1_15_1_0",
+      "frames": 33,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 4,
+        "x": 0.77,
+        "y": 0.89
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_15_1_1",
+      "frames": 70,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 60,
+        "x": 0.5,
+        "y": 0.172
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_15_1_2",
+      "frames": 82,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 16,
+        "x": 0.88,
+        "y": 0.43
+       },
+       {
+        "side": "an",
+        "frame": 72,
+        "x": 0.73,
+        "y": 0.65
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 1.2
+   },
+   {
+    "caption": "…e aparece na hora\npro Pedro",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_15_2_0",
+      "frames": 89,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "ip",
+        "f0": 8,
+        "f1": 89,
+        "ft": 8,
+        "rect": [
+         0.02,
+         0.63,
+         0.98,
+         0.72
+        ],
+        "text": "Apareceu",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "No mercado,\nele pega o milho…",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_15_3_0",
+      "frames": 55,
+      "taps": [],
+      "boxes": [],
+      "cam": true
+     },
+     {
+      "src": "V1_15_3_1",
+      "frames": 35,
+      "taps": [],
+      "boxes": [],
+      "cam": true
+     }
+    ],
+    "narr_at": 0.05
+   },
+   {
+    "caption": "…e some da\nlista da Ana",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V1_15_4_0",
+      "frames": 44,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 18,
+        "x": 0.87,
+        "y": 0.685
+       }
+      ],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 19,
+        "f1": 44,
+        "ft": 19,
+        "rect": [
+         0.02,
+         0.625,
+         0.98,
+         0.715
+        ],
+        "text": "",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     },
+     {
+      "src": "V1_15_4_1",
+      "frames": 59,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 0,
+        "f1": 47,
+        "ft": 5,
+        "rect": [
+         0.02,
+         0.625,
+         0.98,
+         0.715
+        ],
+        "text": "Sumiu",
+        "gone": true,
+        "cont": true
+       }
+      ]
+     }
+    ],
+    "narr_at": 1.2
+   }
+  ],
+  "end": {
+   "line": "A lista de compras da casa toda",
+   "dur": 3.4
+  },
+  "labels": {
+   "an": [
+    "Ana",
+    "Android"
+   ],
+   "ip": [
+    "Pedro",
+    "iPhone"
+   ]
+  },
+  "narration": true
+ },
+ "V1_30": {
+  "sections": [
+   {
+    "caption": "A Ana e o Pedro usam\na mesma lista, cada um\nno seu celular",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_30_0_0",
+      "frames": 135,
+      "taps": [],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "A Ana busca milho\ne põe na lista…",
+    "sub": "",
+    "actor": "an",
+    "parts": [
+     {
+      "src": "V1_30_1_0",
+      "frames": 33,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 4,
+        "x": 0.77,
+        "y": 0.89
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_30_1_1",
+      "frames": 65,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 56,
+        "x": 0.5,
+        "y": 0.172
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_30_1_2",
+      "frames": 82,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 16,
+        "x": 0.88,
+        "y": 0.43
+       },
+       {
+        "side": "an",
+        "frame": 72,
+        "x": 0.73,
+        "y": 0.65
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 1.2
+   },
+   {
+    "caption": "…e na hora aparece\nno celular do Pedro",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_30_2_0",
+      "frames": 87,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "ip",
+        "f0": 8,
+        "f1": 87,
+        "ft": 8,
+        "rect": [
+         0.02,
+         0.63,
+         0.98,
+         0.72
+        ],
+        "text": "Apareceu",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "O Pedro quer cebola.",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V1_30_3_0",
+      "frames": 129,
+      "taps": [],
+      "boxes": [],
+      "cam": true
+     }
+    ],
+    "narr_at": 1.6
+   },
+   {
+    "caption": "Ele tira uma foto\ne põe na lista…",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V1_30_4_0",
+      "frames": 33,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 14,
+        "x": 0.78,
+        "y": 0.91
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_30_4_1",
+      "frames": 51,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 28,
+        "x": 0.5,
+        "y": 0.49
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_30_4_2",
+      "frames": 24,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 8,
+        "x": 0.27,
+        "y": 0.31
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_30_4_3",
+      "frames": 64,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 11,
+        "x": 0.5,
+        "y": 0.82
+       },
+       {
+        "side": "ip",
+        "frame": 47,
+        "x": 0.9,
+        "y": 0.935
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V1_30_4_4",
+      "frames": 60,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 7,
+        "x": 0.5,
+        "y": 0.9
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 1.0
+   },
+   {
+    "caption": "…e a Ana já vê",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_30_5_0",
+      "frames": 57,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 11,
+        "f1": 57,
+        "ft": 11,
+        "rect": [
+         0.02,
+         0.73,
+         0.98,
+         0.82
+        ],
+        "text": "Apareceu",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "No mercado, o Pedro\npega o que precisa…",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V1_30_6_0",
+      "frames": 75,
+      "taps": [],
+      "boxes": [],
+      "cam": true
+     },
+     {
+      "src": "V1_30_6_1",
+      "frames": 46,
+      "taps": [],
+      "boxes": [],
+      "cam": true
+     },
+     {
+      "src": "V1_30_6_2",
+      "frames": 35,
+      "taps": [],
+      "boxes": [],
+      "cam": true
+     }
+    ],
+    "narr_at": 2.2
+   },
+   {
+    "caption": "…e some da lista da Ana.\nNinguém compra em dobro",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V1_30_7_0",
+      "frames": 44,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 18,
+        "x": 0.87,
+        "y": 0.685
+       }
+      ],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 19,
+        "f1": 44,
+        "ft": 19,
+        "rect": [
+         0.02,
+         0.625,
+         0.98,
+         0.715
+        ],
+        "text": "",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     },
+     {
+      "src": "V1_30_7_1",
+      "frames": 34,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 0,
+        "f1": 34,
+        "ft": 5,
+        "rect": [
+         0.02,
+         0.625,
+         0.98,
+         0.715
+        ],
+        "text": "Sumiu",
+        "gone": true,
+        "cont": true
+       }
+      ]
+     },
+     {
+      "src": "V1_30_7_2",
+      "frames": 69,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 7,
+        "x": 0.87,
+        "y": 0.29
+       }
+      ],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 15,
+        "f1": 72,
+        "ft": 41,
+        "rect": [
+         0.02,
+         0.225,
+         0.98,
+         0.315
+        ],
+        "text": "Sumiu",
+        "gone": true,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 1.3
+   },
+   {
+    "caption": "Tirou sem querer?\nÉ só desfazer, e o item\nvolta pra todo mundo",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V1_30_8_0",
+      "frames": 144,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 9,
+        "x": 0.87,
+        "y": 0.39
+       },
+       {
+        "side": "ip",
+        "frame": 84,
+        "x": 0.88,
+        "y": 0.815
+       }
+      ],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 12,
+        "f1": 57,
+        "ft": 37,
+        "rect": [
+         0.02,
+         0.325,
+         0.98,
+         0.415
+        ],
+        "text": "Sumiu",
+        "gone": true,
+        "cont": false
+       },
+       {
+        "side": "an",
+        "f0": 113,
+        "f1": 144,
+        "ft": 113,
+        "rect": [
+         0.02,
+         0.325,
+         0.98,
+         0.415
+        ],
+        "text": "Voltou",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 0.2
+   }
+  ],
+  "end": {
+   "line": "A lista de compras da casa toda",
+   "dur": 5.0
+  },
+  "labels": {
+   "an": [
+    "Ana",
+    "Android"
+   ],
+   "ip": [
+    "Pedro",
+    "iPhone"
+   ]
+  },
+  "narration": true
+ },
+ "V2": {
+  "sections": [
+   {
+    "caption": "Ceia de Natal?\nMonte a lista com a família,\ncada um no seu celular",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V2_0_0",
+      "frames": 144,
+      "taps": [],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "A Ana põe o peru…",
+    "sub": "",
+    "actor": "an",
+    "parts": [
+     {
+      "src": "V2_1_0",
+      "frames": 27,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 0,
+        "x": 0.77,
+        "y": 0.89
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V2_1_1",
+      "frames": 71,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 59,
+        "x": 0.5,
+        "y": 0.79
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "…e aparece pro Pedro",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V2_2_0",
+      "frames": 57,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "ip",
+        "f0": 4,
+        "f1": 57,
+        "ft": 4,
+        "rect": [
+         0.02,
+         0.74,
+         0.98,
+         0.83
+        ],
+        "text": "Apareceu",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "O Pedro lembra\ndo espumante…",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V2_3_0",
+      "frames": 66,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 7,
+        "x": 0.88,
+        "y": 0.575
+       },
+       {
+        "side": "ip",
+        "frame": 56,
+        "x": 0.65,
+        "y": 0.69
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "…e a Ana vê na hora",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V2_4_0",
+      "frames": 82,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 54,
+        "f1": 82,
+        "ft": 54,
+        "rect": [
+         0.02,
+         0.775,
+         0.98,
+         0.855
+        ],
+        "text": "Apareceu",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 1.0
+   },
+   {
+    "caption": "No mercado, pegou?\nSome da lista\nde todo mundo",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V2_5_0",
+      "frames": 140,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 37,
+        "x": 0.87,
+        "y": 0.3
+       }
+      ],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 38,
+        "f1": 86,
+        "ft": 58,
+        "rect": [
+         0.02,
+         0.28,
+         0.98,
+         0.37
+        ],
+        "text": "Sumiu",
+        "gone": true,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 0.2
+   }
+  ],
+  "end": {
+   "line": "Boas festas!",
+   "dur": 3.3
+  },
+  "labels": {
+   "an": [
+    "Ana",
+    "Android"
+   ],
+   "ip": [
+    "Pedro",
+    "iPhone"
+   ]
+  },
+  "narration": true
+ },
+ "V3": {
+  "sections": [
+   {
+    "caption": "A Ana já usa o MercadoJunto.\nO Pedro ainda não.",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V3_0_0",
+      "frames": 134,
+      "taps": [],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "Ela toca em\nConvidar para a lista…",
+    "sub": "",
+    "actor": "an",
+    "parts": [
+     {
+      "src": "V3_1_0",
+      "frames": 99,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 38,
+        "x": 0.94,
+        "y": 0.075
+       },
+       {
+        "side": "an",
+        "frame": 94,
+        "x": 0.4,
+        "y": 0.165
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "…e manda o link\npelo WhatsApp",
+    "sub": "",
+    "actor": "an",
+    "parts": [
+     {
+      "src": "V3_2_0",
+      "frames": 68,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 47,
+        "x": 0.92,
+        "y": 0.905
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "O Pedro toca\nno link…",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V3_3_0",
+      "frames": 61,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 32,
+        "x": 0.3,
+        "y": 0.6
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "…e pede para entrar\nna lista da Ana",
+    "sub": "",
+    "actor": "ip",
+    "parts": [
+     {
+      "src": "V3_4_0",
+      "frames": 65,
+      "taps": [],
+      "boxes": []
+     },
+     {
+      "src": "V3_4_1",
+      "frames": 33,
+      "taps": [
+       {
+        "side": "ip",
+        "frame": 7,
+        "x": 0.5,
+        "y": 0.64
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V3_4_2",
+      "frames": 33,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "an",
+        "f0": 11,
+        "f1": 54,
+        "ft": 11,
+        "rect": [
+         0.02,
+         0.108,
+         0.98,
+         0.158
+        ],
+        "text": "Pedido chegou",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     }
+    ],
+    "narr_at": 1.6
+   },
+   {
+    "caption": "A Ana recebe o pedido\ne aprova",
+    "sub": "",
+    "actor": "an",
+    "parts": [
+     {
+      "src": "V3_5_0",
+      "frames": 75,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 59,
+        "x": 0.5,
+        "y": 0.13
+       }
+      ],
+      "boxes": []
+     },
+     {
+      "src": "V3_5_1",
+      "frames": 51,
+      "taps": [
+       {
+        "side": "an",
+        "frame": 37,
+        "x": 0.78,
+        "y": 0.81
+       }
+      ],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   },
+   {
+    "caption": "Pronto: os dois usam\na mesma lista",
+    "sub": "",
+    "actor": "",
+    "parts": [
+     {
+      "src": "V3_6_0",
+      "frames": 51,
+      "taps": [],
+      "boxes": [
+       {
+        "side": "ip",
+        "f0": 14,
+        "f1": 51,
+        "ft": 14,
+        "rect": [
+         0.02,
+         0.125,
+         0.98,
+         0.62
+        ],
+        "text": "Entrou na lista",
+        "gone": false,
+        "cont": false
+       }
+      ]
+     },
+     {
+      "src": "V3_6_1",
+      "frames": 60,
+      "taps": [],
+      "boxes": []
+     }
+    ],
+    "narr_at": 0.2
+   }
+  ],
+  "end": {
+   "line": "Convide quem faz compras com você",
+   "dur": 4.0
+  },
+  "labels": {
+   "an": [
+    "Ana",
+    "Android"
+   ],
+   "ip": [
+    "Pedro",
+    "iPhone"
+   ]
+  },
+  "narration": true
+ }
+}

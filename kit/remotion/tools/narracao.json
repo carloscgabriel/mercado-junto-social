@@ -1,0 +1,44 @@
+{
+ "chain": "highpass=f=90:poles=2,afftdn=nr=6:nf=-75:tn=1,agate=range=0.3:threshold=0.004:ratio=2:attack=5:release=150,lowshelf=f=160:g=-3,equalizer=f=350:t=q:w=1.2:g=-2,equalizer=f=3000:t=q:w=1.0:g=2.5,highshelf=f=8000:g=1,deesser=i=0.5:m=0.5:f=0.5,acompressor=threshold=-22dB:ratio=3:attack=6:release=120:makeup=3,alimiter=limit=0.9:level=disabled",
+ "videos": {
+  "V1_15": [
+   {"take": "V1 curto 2.m4a", "a": 1.78, "b": 4.96, "text": "A Ana e o Pedro usam a mesma lista"},
+   {"take": "V1 curto 2.m4a", "a": 5.7, "b": 7.84, "text": "Em casa, a Ana põe milho na lista"},
+   {"take": "V1 curto 2.m4a", "a": 8.6, "b": 10.55, "text": "e aparece na hora pro Pedro"},
+   {"take": "V1 curto 2.m4a", "a": 11.1, "b": 13.12, "text": "No mercado, ele pega o milho"},
+   {"take": "V1 curto 2.m4a", "a": 13.86, "b": 15.1, "text": "e some da lista da Ana"},
+   {"take": "V1 curto 2.m4a", "a": 16.16, "b": 18.66, "text": "MercadoJunto. Grátis e sem anúncios"}
+  ],
+  "V1_30": [
+   {"take": "V1 longo 2.m4a", "a": 3.0, "b": 6.82, "text": "A Ana e o Pedro usam a mesma lista, cada um no seu celular"},
+   {"take": "V1 longo 2.m4a", "a": 7.7, "b": 9.97, "text": "A Ana busca milho e põe na lista"},
+   {"take": "V1 longo 2.m4a", "a": 10.62, "b": 12.82, "text": "e na hora aparece no celular do Pedro"},
+   {"take": "V1 longo 2.m4a", "a": 13.58, "b": 14.88, "text": "O Pedro quer cebola"},
+   {"take": "V1 longo 2.m4a", "a": 15.14, "b": 16.5, "text": "Ele tira uma foto e põe na lista"},
+   {"take": "V1 longo 2.m4a", "a": 17.05, "b": 17.96, "text": "e a Ana já vê"},
+   {"take": "V1 longo 2.m4a", "a": 19.32, "b": 21.7, "text": "No mercado, o Pedro pega o que precisa"},
+   {"take": "V1 longo 2.m4a", "a": 22.47, "b": 25.2, "text": "e some da lista da Ana. Ninguém compra em dobro"},
+   {"take": "V1 longo 1.m4a", "a": 24.82, "b": 28.55, "text": "Tirou sem querer? É só desfazer, e o item volta pra todo mundo"},
+   {"take": "V1 longo 1.m4a", "a": 29.52, "b": 33.55, "text": "MercadoJunto. Grátis e sem anúncios, no iPhone e no Android"}
+  ],
+  "V2": [
+   {"take": "V2-2.m4a", "a": 2.62, "b": 6.72, "text": "Ceia de Natal? Monte a lista com a família, cada um no seu celular"},
+   {"take": "V2-1.m4a", "a": 8.55, "b": 9.74, "text": "A Ana põe o peru"},
+   {"take": "V2-1.m4a", "a": 10.82, "b": 12.0, "text": "e aparece pro Pedro"},
+   {"take": "V2-1.m4a", "a": 12.95, "b": 14.48, "text": "O Pedro lembra do espumante"},
+   {"take": "V2-2.m4a", "a": 14.38, "b": 15.45, "text": "e a Ana vê na hora"},
+   {"take": "V2-1.m4a", "a": 17.68, "b": 21.64, "text": "No mercado, pegou? Some da lista de todo mundo"},
+   {"take": "V2-1.m4a", "a": 22.32, "b": 24.7, "text": "MercadoJunto. Boas festas"}
+  ],
+  "V3": [
+   {"take": "V3-2.m4a", "a": 2.88, "b": 6.65, "text": "A Ana já usa o MercadoJunto. O Pedro ainda não"},
+   {"take": "V3-2.m4a", "a": 7.35, "b": 9.9, "text": "Ela toca em Convidar para a lista"},
+   {"take": "V3-2.m4a", "a": 10.55, "b": 12.1, "text": "e manda o link pelo WhatsApp"},
+   {"take": "V3-2.m4a", "a": 13.33, "b": 14.7, "text": "O Pedro toca no link"},
+   {"take": "V3-2.m4a", "a": 15.48, "b": 17.14, "text": "e pede para entrar na lista da Ana"},
+   {"take": "V3-2.m4a", "a": 18.35, "b": 20.52, "text": "A Ana recebe o pedido e aprova"},
+   {"take": "V3-2.m4a", "a": 21.3, "b": 23.82, "text": "Pronto: os dois usam a mesma lista"},
+   {"take": "V3-2.m4a", "a": 24.9, "b": 28.02, "text": "MercadoJunto. Convide quem faz compras com você"}
+  ]
+ }
+}

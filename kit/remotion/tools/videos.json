@@ -1,0 +1,153 @@
+{
+ "V1_15": {
+  "labels": {"an": ["Ana", "Android"], "ip": ["Pedro", "iPhone"]},
+  "end": {"line": "A lista de compras da casa toda", "dur": 3.4},
+  "sections": [
+   {"caption": "A Ana e o Pedro usam\na mesma lista", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 2, "ip": [0.0, 1.2], "dur": 3.9}
+    ]},
+   {"caption": "Em casa, a Ana põe\nmilho na lista…", "sub": "", "actor": "an", "narr_at": 1.2,
+    "parts": [
+     {"pair": 2, "ip": [1.2, 2.3], "speed": 1.0, "taps": [{"side": "an", "t": 2.02, "x": 0.77, "y": 0.89}]},
+     {"pair": 2, "ip": [2.7, 5.75], "speed": 1.3, "taps": [{"side": "an", "t": 6.02, "x": 0.5, "y": 0.172}]},
+     {"pair": 2, "ip": [11.7, 14.45], "speed": 1.0, "taps": [{"side": "an", "t": 12.92, "x": 0.88, "y": 0.43}, {"side": "an", "t": 14.82, "x": 0.73, "y": 0.65}]}
+    ]},
+   {"caption": "…e aparece na hora\npro Pedro", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 2, "ip": [14.45, 16.3], "speed": 1.0, "boxes": [{"side": "ip", "t0": 14.73, "t1": 16.3, "rect": [0.02, 0.63, 0.98, 0.72], "text": "Apareceu"}], "hold_end": 1.1}
+    ]},
+   {"caption": "No mercado,\nele pega o milho…", "sub": "", "actor": "", "narr_at": 0.05,
+    "parts": [
+     {"cam": "20261206_212626.mp4", "t": [0.3, 2.15], "speed": 1.0},
+     {"cam": "20261206_212626.mp4", "t": [4.75, 5.9], "speed": 1.0}
+    ]},
+   {"caption": "…e some da\nlista da Ana", "sub": "", "actor": "ip", "narr_at": 1.2,
+    "parts": [
+     {"pair": 7, "ip": [1.7, 3.15], "speed": 1.0, "taps": [{"side": "ip", "t": 2.28, "x": 0.87, "y": 0.685}], "boxes": [{"side": "an", "t0": 2.25, "t1": 3.06, "rect": [0.02, 0.625, 0.98, 0.715]}]},
+     {"pair": 7, "ip": [3.15, 4.9], "speed": 1.0, "hold_end": 0.2, "boxes": [{"side": "an", "t0": 3.06, "t1": 4.6, "rect": [0.02, 0.625, 0.98, 0.715], "text": "Sumiu", "tt": 3.23, "cont": true}]}
+    ]}
+  ]
+ },
+ "V1_30": {
+  "labels": {"an": ["Ana", "Android"], "ip": ["Pedro", "iPhone"]},
+  "end": {"line": "A lista de compras da casa toda", "dur": 5.0},
+  "sections": [
+   {"caption": "A Ana e o Pedro usam\na mesma lista, cada um\nno seu celular", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 2, "ip": [0.0, 1.2], "dur": 4.5}
+    ]},
+   {"caption": "A Ana busca milho\ne põe na lista…", "sub": "", "actor": "an", "narr_at": 1.2,
+    "parts": [
+     {"pair": 2, "ip": [1.2, 2.3], "speed": 1.0, "taps": [{"side": "an", "t": 2.02, "x": 0.77, "y": 0.89}]},
+     {"pair": 2, "ip": [2.7, 5.75], "speed": 1.4, "taps": [{"side": "an", "t": 6.02, "x": 0.5, "y": 0.172}]},
+     {"pair": 2, "ip": [11.7, 14.45], "speed": 1.0, "taps": [{"side": "an", "t": 12.92, "x": 0.88, "y": 0.43}, {"side": "an", "t": 14.82, "x": 0.73, "y": 0.65}]}
+    ]},
+   {"caption": "…e na hora aparece\nno celular do Pedro", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 2, "ip": [14.45, 15.9], "speed": 1.0, "boxes": [{"side": "ip", "t0": 14.73, "t1": 15.9, "rect": [0.02, 0.63, 0.98, 0.72], "text": "Apareceu"}], "hold_end": 1.42}
+    ]},
+   {"caption": "O Pedro quer cebola.", "sub": "", "actor": "ip", "narr_at": 1.6,
+    "parts": [
+     {"cam": "20261207_180335.mp4", "t": [1.8, 6.1], "speed": 1.0}
+    ]},
+   {"caption": "Ele tira uma foto\ne põe na lista…", "sub": "", "actor": "ip", "narr_at": 1.0,
+    "parts": [
+     {"pair": 4, "ip": [1.2, 2.3], "speed": 1.0, "taps": [{"side": "ip", "t": 1.65, "x": 0.78, "y": 0.91}]},
+     {"pair": 4, "ip": [6.6, 8.3], "speed": 1.0, "taps": [{"side": "ip", "t": 7.55, "x": 0.5, "y": 0.49}]},
+     {"pair": 4, "ip": [9.4, 10.2], "speed": 1.0, "taps": [{"side": "ip", "t": 9.68, "x": 0.27, "y": 0.31}]},
+     {"pair": 4, "ip": [13.45, 16.0], "speed": 1.2, "taps": [{"side": "ip", "t": 13.88, "x": 0.5, "y": 0.82}, {"side": "ip", "t": 15.31, "x": 0.9, "y": 0.935}]},
+     {"pair": 4, "ip": [21.1, 23.6], "speed": 1.25, "taps": [{"side": "ip", "t": 21.41, "x": 0.5, "y": 0.9}]}
+    ]},
+   {"caption": "…e a Ana já vê", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 4, "ip": [23.6, 25.5], "speed": 1.0, "boxes": [{"side": "an", "t0": 24.3, "t1": 25.83, "rect": [0.02, 0.73, 0.98, 0.82], "text": "Apareceu"}]}
+    ]},
+   {"caption": "No mercado, o Pedro\npega o que precisa…", "sub": "", "actor": "", "narr_at": 2.2,
+    "parts": [
+     {"cam": "20261206_212428.mp4", "t": [4.3, 6.8], "speed": 1.0},
+     {"cam": "20261206_212626.mp4", "t": [0.6, 2.15], "speed": 1.0},
+     {"cam": "20261206_212626.mp4", "t": [4.75, 5.9], "speed": 1.0}
+    ]},
+   {"caption": "…e some da lista da Ana.\nNinguém compra em dobro", "sub": "", "actor": "ip", "narr_at": 1.3,
+    "parts": [
+     {"pair": 7, "ip": [1.7, 3.15], "speed": 1.0, "taps": [{"side": "ip", "t": 2.28, "x": 0.87, "y": 0.685}], "boxes": [{"side": "an", "t0": 2.25, "t1": 3.06, "rect": [0.02, 0.625, 0.98, 0.715]}]},
+     {"pair": 7, "ip": [3.15, 4.3], "speed": 1.0, "boxes": [{"side": "an", "t0": 3.06, "t1": 4.2, "rect": [0.02, 0.625, 0.98, 0.715], "text": "Sumiu", "tt": 3.23, "cont": true}]},
+     {"pair": 7, "ip": [5.6, 7.9], "speed": 1.0, "taps": [{"side": "ip", "t": 5.85, "x": 0.87, "y": 0.29}], "boxes": [{"side": "an", "t0": 6.0, "t1": 7.9, "rect": [0.02, 0.225, 0.98, 0.315], "text": "Sumiu", "tt": 6.87}]}
+    ]},
+   {"caption": "Tirou sem querer?\nÉ só desfazer, e o item\nvolta pra todo mundo", "sub": "", "actor": "ip",
+    "parts": [
+     {"pair": 9, "ip": [1.4, 6.2], "speed": 1.0, "taps": [{"side": "ip", "t": 1.71, "x": 0.87, "y": 0.39}, {"side": "ip", "t": 4.21, "x": 0.88, "y": 0.815}], "boxes": [{"side": "an", "t0": 2.0, "t1": 3.5, "rect": [0.02, 0.325, 0.98, 0.415], "text": "Sumiu", "tt": 2.83}, {"side": "an", "t0": 5.37, "t1": 6.4, "rect": [0.02, 0.325, 0.98, 0.415], "text": "Voltou"}]}
+    ]}
+  ]
+ },
+ "V2": {
+  "labels": {"an": ["Ana", "Android"], "ip": ["Pedro", "iPhone"]},
+  "end": {"line": "Boas festas!", "dur": 3.3},
+  "sections": [
+   {"caption": "Ceia de Natal?\nMonte a lista com a família,\ncada um no seu celular", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 11, "ip": [0.0, 1.0], "dur": 4.8}
+    ]},
+   {"caption": "A Ana põe o peru…", "sub": "", "actor": "an",
+    "parts": [
+     {"pair": 11, "ip": [1.0, 1.9], "speed": 1.0, "taps": [{"side": "an", "t": 1.7, "x": 0.77, "y": 0.89}]},
+     {"pair": 11, "ip": [14.7, 17.05], "speed": 1.0, "taps": [{"side": "an", "t": 17.35, "x": 0.5, "y": 0.79}]}
+    ]},
+   {"caption": "…e aparece pro Pedro", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 11, "ip": [17.05, 18.7], "speed": 1.0, "boxes": [{"side": "ip", "t0": 17.2, "t1": 18.7, "rect": [0.02, 0.74, 0.98, 0.83], "text": "Apareceu"}], "hold_end": 0.25}
+    ]},
+   {"caption": "O Pedro lembra\ndo espumante…", "sub": "", "actor": "ip",
+    "parts": [
+     {"pair": 11, "ip": [93.1, 95.75], "an": [93.4, 96.05], "speed": 1.2, "taps": [{"side": "ip", "t": 93.38, "x": 0.88, "y": 0.575}, {"side": "ip", "t": 95.35, "x": 0.65, "y": 0.69}]}
+    ]},
+   {"caption": "…e a Ana vê na hora", "sub": "", "actor": "", "narr_at": 1.0,
+    "parts": [
+     {"pair": 11, "ip": [95.75, 98.5], "an": [96.05, 98.8], "speed": 1.0, "boxes": [{"side": "an", "t0": 97.85, "t1": 98.8, "rect": [0.02, 0.775, 0.98, 0.855], "text": "Apareceu"}]}
+    ]},
+   {"caption": "No mercado, pegou?\nSome da lista\nde todo mundo", "sub": "", "actor": "ip",
+    "parts": [
+     {"pair": 11, "ip": [101.9, 104.0], "an": [102.03, 104.13], "speed": 1.0, "taps": [{"side": "ip", "t": 102.25, "x": 0.87, "y": 0.3}], "boxes": [{"side": "an", "t0": 102.4, "t1": 104.0, "rect": [0.02, 0.28, 0.98, 0.37], "text": "Sumiu", "tt": 103.05}], "holds": [{"side": "ip", "t": 102.05, "d": 0.9}], "hold_end": 1.65}
+    ]}
+  ]
+ },
+ "V3": {
+  "labels": {"an": ["Ana", "Android"], "ip": ["Pedro", "iPhone"]},
+  "end": {"line": "Convide quem faz compras com você", "dur": 4.0},
+  "sections": [
+   {"caption": "A Ana já usa o MercadoJunto.\nO Pedro ainda não.", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 13, "ip": [0.3, 2.15], "dur": 4.45}
+    ]},
+   {"caption": "Ela toca em\nConvidar para a lista…", "sub": "", "actor": "an",
+    "parts": [
+     {"pair": 13, "ip": [2.15, 3.85], "speed": 1.0, "taps": [{"side": "an", "t": 3.05, "x": 0.94, "y": 0.075}, {"side": "an", "t": 4.5, "x": 0.4, "y": 0.165}], "holds": [{"side": "an", "t": 3.0, "d": 1.2}, {"side": "an", "t": 4.1, "d": 0.4}]}
+    ]},
+   {"caption": "…e manda o link\npelo WhatsApp", "sub": "", "actor": "an",
+    "parts": [
+     {"pair": 13, "ip": [3.85, 3.85], "an": [11.3, 13.8], "lead": "an", "speed": 1.15, "taps": [{"side": "an", "t": 13.12, "x": 0.92, "y": 0.905}], "blur": [{"side": "an", "rect": [0.12, 0.045, 0.63, 0.105]}], "hold_end": 0.1}
+    ]},
+   {"caption": "O Pedro toca\nno link…", "sub": "", "actor": "ip",
+    "parts": [
+     {"pair": 13, "ip": [18.9, 20.45], "an": [25.5, 25.5], "speed": 1.0, "taps": [{"side": "ip", "t": 19.85, "x": 0.3, "y": 0.6}], "blur": [{"side": "ip", "rect": [0.0, 0.06, 0.56, 0.165], "until": 20.32}], "holds": [{"side": "ip", "t": 19.3, "d": 0.1}], "hold_end": 0.37}
+    ]},
+   {"caption": "…e pede para entrar\nna lista da Ana", "sub": "", "actor": "ip", "narr_at": 1.6,
+    "parts": [
+     {"pair": 13, "ip": [20.45, 22.6], "an": [25.5, 25.5], "speed": 1.0},
+     {"pair": 13, "ip": [25.4, 26.5], "an": [25.5, 25.5], "speed": 1.0, "taps": [{"side": "ip", "t": 25.65, "x": 0.5, "y": 0.64}]},
+     {"pair": 13, "ip": [29.3, 30.4], "an": [29.4, 30.5], "speed": 1.0, "boxes": [{"side": "an", "t0": 29.77, "t1": 31.2, "rect": [0.02, 0.108, 0.98, 0.158], "text": "Pedido chegou"}]}
+    ]},
+   {"caption": "A Ana recebe o pedido\ne aprova", "sub": "", "actor": "an",
+    "parts": [
+     {"pair": 13, "ip": [30.4, 32.2], "an": [30.5, 33.5], "lead": "an", "speed": 1.2, "taps": [{"side": "an", "t": 32.85, "x": 0.5, "y": 0.13}]},
+     {"pair": 13, "ip": [32.2, 33.9], "an": [38.9, 40.6], "lead": "an", "speed": 1.0, "taps": [{"side": "an", "t": 40.15, "x": 0.78, "y": 0.81}]}
+    ]},
+   {"caption": "Pronto: os dois usam\na mesma lista", "sub": "", "actor": "",
+    "parts": [
+     {"pair": 13, "ip": [44.3, 46.0], "speed": 1.0, "boxes": [{"side": "ip", "t0": 44.75, "t1": 46.0, "rect": [0.02, 0.125, 0.98, 0.62], "text": "Entrou na lista"}]},
+     {"pair": 13, "ip": [47.3, 49.3], "speed": 1.0}
+    ]}
+  ]
+ }
+}

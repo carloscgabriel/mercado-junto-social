@@ -1,0 +1,9 @@
+{
+ "id": "exemplo-remix-leite",
+ "tipo": "remix",
+ "secoes": [
+  {"de": "V1_15", "secao": 0, "legenda": "Quem nunca chegou\nem casa com leite\nem dobro?", "narracao": "novas/exemplo-leite_1.mp3"},
+  {"de": "V1_30", "secao": 7, "legenda": "Pegou no mercado?\nSome da lista\nde todo mundo", "narracao": "novas/exemplo-leite_2.mp3"}
+ ],
+ "final": {"linha": "A lista de compras da casa"}
+}

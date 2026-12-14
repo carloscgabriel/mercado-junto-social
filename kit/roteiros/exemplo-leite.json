@@ -1,0 +1,9 @@
+{
+ "id": "exemplo-leite",
+ "tipo": "dica",
+ "secoes": [
+  {"legenda": "Quem nunca chegou\nem casa com leite\nem dobro?", "narracao": "novas/exemplo-leite_1.mp3", "grande": true},
+  {"legenda": "Uma lista só,\nno celular de todos", "sub": "O que alguém já pegou some da lista na hora.", "imagem": "clean_IMG_0391.png", "narracao": "novas/exemplo-leite_2.mp3"}
+ ],
+ "final": {"linha": "A lista de compras da casa", "dur": 3}
+}
