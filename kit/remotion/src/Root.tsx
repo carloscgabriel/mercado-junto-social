@@ -9,7 +9,7 @@ import {BannerYouTube, CapaFacebook} from './Capa';
 import posts from './posts.gen.json';
 import remix from './remix.gen.json';
 
-// Kit das redes (kit/LEIAME.md): montagens novas a partir dos trechos de V1/V2/V3 (remix-<id>),
+// Kit das redes: montagens novas a partir dos trechos de V1/V2/V3 (remix-<id>),
 // vídeos de dica (dica-<id>), posts de imagem (post-<id>) e capas dos perfis.
 const REMIX = remix as unknown as Record<string, Video>;
 const POSTS = posts as unknown as Record<string, React.ComponentProps<typeof Slide>>;
