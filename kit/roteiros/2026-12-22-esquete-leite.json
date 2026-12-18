@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-22-esquete-leite",
+ "tipo": "esquete-ia",
+ "cena": {
+  "ferramenta": "ElevenLabs creative_generate_video",
+  "modelo": "veo-3.1-fast-generate-001",
+  "parametros": {
+   "aspect_ratio": "9:16",
+   "duration_secs": 8,
+   "generate_audio": true
+  },
+  "prompt": "Vertical 9:16 short comedy sketch in a naturalistic mockumentary style (like The Office): photorealistic, natural daylight, small modern Brazilian apartment kitchen, understated realistic acting, no exaggerated faces. Static camera at eye level, framing both people from the knees up, with a white single-door refrigerator fully visible from floor to top behind them, its door hinged on its left edge and closed at the start.\n\nThe milk: plain white 1-liter cartons with a single solid blue band, no print. The man holds exactly ONE carton in his right hand for the whole video and never lets go of it or puts it anywhere; he carries nothing else.\n\n[00:00-00:02] A Brazilian man in his 30s, short dark hair, blue t-shirt, walks in from the left, stops next to the fridge, lifts his one carton with a proud little smile and says casually in Brazilian Portuguese: \"Lembrei do leite!\"\n[00:02-00:04] A Brazilian woman in her 30s, curly hair tied up, green blouse, already standing by the fridge, says nothing and calmly opens the fridge door. The shelves and the inside of the door are full of about ten cartons identical to his.\n[00:04-00:06] He looks at the full fridge, then at the carton in his hand. Both slowly turn and look into the camera with subtle, natural expressions, like real people in a mildly embarrassing moment: a slow blink, eyebrows raised just slightly, a tiny awkward pressed-lip smile. A quiet, natural pause.\n[00:06-00:08] Without a word, he turns and walks out of the left edge of the frame still holding his carton; she turns and walks out of the right edge. The open fridge full of milk remains in the empty frame.\n\nAudio: his one line, natural room tone, a single soft comedic piano note during the pause. No music, no other dialogue, no on-screen text."
+ },
+ "montagem": {
+  "trecho": "0 a 5,0 s; quadro congelado até 7,4 s",
+  "faixas": "o modelo entrega 720 × 1014 dentro de 720 × 1280: legendas nas faixas pretas",
+  "legendas": [
+   {
+    "texto": "Toda casa tem um desses",
+    "onde": "faixa de cima",
+    "de": 0,
+    "ate": 5.0
+   },
+   {
+    "texto": "“Lembrei do leite!”",
+    "onde": "faixa de baixo",
+    "de": 0.15,
+    "ate": 1.7
+   },
+   {
+    "texto": "Pra não comprar leite em dobro…",
+    "onde": "faixa de baixo",
+    "de": 5.0,
+    "ate": 7.4
+   }
+  ],
+  "narracao": {
+   "voice_id": "ORgG8rwdAiMYRug8RJwR",
+   "texto": "[rindo de leve] Pra não comprar leite em dobro: MercadoJunto. Uma lista só, no celular de todo mundo.",
+   "partes": "0-2,6 s em 4,85 s; resto em 7,5 s"
+  },
+  "final": {
+   "composicao": "dica-leite-fim",
+   "linha": "Uma lista só, no celular de todo mundo.",
+   "dur": 4.6
+  }
+ },
+ "midia": "midia/2026-12/2026-12-22-esquete-leite.mp4"
+}
