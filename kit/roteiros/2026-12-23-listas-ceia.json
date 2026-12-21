@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-23-listas-ceia",
+ "tipo": "carrossel-listas",
+ "composicao": "lista-2026-12-23-listas-ceia-<n> (src/ListaMeme.tsx)",
+ "uso": "copiar \"slides\" para src/listas.gen.json, na chave do id, e rodar ./render_kit.sh lista-<id>-1 … lista-<id>-7",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "A lista da ceia\nsegundo cada um\nda família",
+   "sub": "Marque quem é quem 👀"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Versão da mãe",
+   "itens": [
+    "Peru",
+    "Farofa",
+    "Arroz com passas",
+    "Salpicão",
+    "Pavê",
+    "Outro peru, vai que falta"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Versão do pai",
+   "itens": [
+    "Carvão",
+    "Gelo",
+    "Cerveja",
+    "Mais gelo",
+    "Pilha pro pisca-pisca",
+    "Pavê (só pela piada)"
+   ],
+   "nota": "“É pavê ou pacumê?”"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Versão da tia",
+   "itens": [
+    "Uva-passa",
+    "Uva-passa",
+    "Uva-passa",
+    "~Sem uva-passa",
+    "Uva-passa de novo"
+   ],
+   "nota": "Pro arroz, pra farofa e pro salpicão"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Versão do primo",
+   "itens": [
+    "Refrigerante",
+    "Batata palha",
+    "Carregador",
+    "Senha do wi-fi"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Versão da vó",
+   "itens": [
+    "Tudo isso aí",
+    "em dobro"
+   ],
+   "nota": "Porque sempre aparece mais gente"
+  },
+  {
+   "tipo": "final",
+   "titulo": "Resultado: três perus\ne nenhum gelo",
+   "sub": "No MercadoJunto, a família toda põe na mesma lista, cada um no seu celular. Quem vai ao mercado tira o que pegou.",
+   "imagem": "clean_IMG_0388.png"
+  }
+ ],
+ "midia": [
+  "midia/2026-12/2026-12-23-listas-ceia-1.jpg",
+  "midia/2026-12/2026-12-23-listas-ceia-2.jpg",
+  "midia/2026-12/2026-12-23-listas-ceia-3.jpg",
+  "midia/2026-12/2026-12-23-listas-ceia-4.jpg",
+  "midia/2026-12/2026-12-23-listas-ceia-5.jpg",
+  "midia/2026-12/2026-12-23-listas-ceia-6.jpg",
+  "midia/2026-12/2026-12-23-listas-ceia-7.jpg"
+ ]
+}

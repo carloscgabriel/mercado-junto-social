@@ -15,6 +15,10 @@ const REMIX = remix as unknown as Record<string, Video>;
 const POSTS = posts as unknown as Record<string, React.ComponentProps<typeof Slide>>;
 import {Slide, SLIDES} from './Carousel';
 import {Poster} from './Poster';
+import {Esquete, ESQUETES, esqueteFrames} from './Esquete';
+import {ListaMemeSlide, ListaSlide} from './ListaMeme';
+import listas from './listas.gen.json';
+const LISTAS = listas as unknown as Record<string, {slides: ListaSlide[]}>;
 
 export const Root: React.FC = () => (
   <>
@@ -45,6 +49,14 @@ export const Root: React.FC = () => (
     ))}
     {Object.keys(POSTS).map((id) => (
       <Still key={'p' + id} id={`post-${id}`} component={Slide} width={1080} height={1350} defaultProps={POSTS[id]} />
+    ))}
+    {Object.keys(LISTAS).flatMap((id) => LISTAS[id].slides.map((sl, i) => (
+      <Still key={`l${id}${i}`} id={`lista-${id}-${i + 1}`} component={ListaMemeSlide} width={1080} height={1350}
+        defaultProps={{...sl, n: i + 1, total: LISTAS[id].slides.length}} />
+    )))}
+    {Object.keys(ESQUETES).map((id) => (
+      <Composition key={'e' + id} id={`esquete-${id}`} component={Esquete} durationInFrames={esqueteFrames(ESQUETES[id])} fps={30}
+        width={1080} height={1920} defaultProps={{id}} />
     ))}
     <Still id="capa-facebook" component={CapaFacebook} width={1640} height={624} />
     <Still id="banner-youtube" component={BannerYouTube} width={2560} height={1440} />

@@ -51,7 +51,7 @@ const Moment: React.FC<{s: DicaSection; last: boolean}> = ({s, last}) => {
   );
 };
 
-const EndCard: React.FC<{line?: string}> = ({line}) => {
+export const EndCard: React.FC<{line?: string}> = ({line}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const b = spring({frame: f, fps, config: {damping: 200}, durationInFrames: 14});

@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-27-esquete-reveillon",
+ "tipo": "esquete-ia",
+ "cena": {
+  "ferramenta": "ElevenLabs creative_generate_video",
+  "modelo": "veo-3.1-lite-generate-001",
+  "parametros": {"aspect_ratio": "9:16", "duration_secs": 8, "generate_audio": true},
+  "prompt": "Vertical 9:16 short comedy sketch in a naturalistic mockumentary style: photorealistic, understated realistic acting, subtle natural faces. Static camera at chest height, eye level, framing four friends side by side from the waist up, facing the camera. Night on the wooden balcony of a simple Brazilian beach house: warm string lights overhead, the dark sea and a sandy beach behind them, colorful fireworks blooming far away in the sky over the sea.\n\nThe four friends, all Brazilian, in their 30s, in light white summer clothes for New Year's Eve. Each one holds exactly one object in the right hand for the whole video, already filled with sparkling champagne, and carries nothing else:\n- far left: a tall man with a short dark beard holds a small dented aluminum cooking pot by its long handle;\n- second from left: a woman with straight black shoulder-length hair holds a plain white coffee mug;\n- second from right: a woman with curly hair tied up holds a tall clear glass flower vase;\n- far right: a man with round glasses holds an opened green champagne bottle.\n\n[00:00-00:02] Fireworks bloom behind them. All four raise their objects together at chest height and say cheerfully in Brazilian Portuguese: \"Feliz ano novo!\"\n[00:02-00:05] They gently clink the pot, the mug, the vase and the bottle together in the middle, with a dull clunk. The bearded man lifts the pot with both hands and carefully sips from its rim. The woman with the vase looks down at it for a second, gives a tiny shrug and takes a small sip.\n[00:05-00:08] All four slowly look into the camera with subtle, natural expressions of people making the best of it: a small resigned smile, raised eyebrows, a slow nod. A quiet, natural pause, the fireworks still blooming behind them.\n\nAudio: the four say their one line together; distant fireworks popping and crackling; soft sea waves; a single soft comedic piano note during the final pause. No music, no other dialogue, no on-screen text."
+ },
+ "montagem": {
+  "trecho": {"de": 0, "dur": 8, "congela": 0},
+  "volume_clipe": 0.7,
+  "legendas": [
+   {"texto": "Réveillon na praia com 10 pessoas…", "onde": "topo", "de": 0, "ate": 8},
+   {"texto": "“Feliz ano novo!”", "onde": "baixo", "de": 0.1, "ate": 1.9},
+   {"texto": "…e ninguém comprou copo", "onde": "baixo", "de": 2.2, "ate": 6.9},
+   {"texto": "Dez pessoas, uma lista só", "onde": "baixo", "de": 7.0, "ate": 8.0}
+  ],
+  "narracao": {"voice_id": "BECjFqjKpX1jVslC0trK", "modelo": "eleven_v4", "texto": "[achando graça] Dez pessoas, uma lista só: Mercado Junto.", "inicio": 7.0},
+  "final": {"linha": "Até 10 pessoas na mesma lista.", "dur": 2.5}
+ },
+ "midia": "midia/2026-12/2026-12-27-esquete-reveillon.mp4"
+}
