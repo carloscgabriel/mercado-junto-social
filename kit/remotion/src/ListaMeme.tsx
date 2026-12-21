@@ -63,7 +63,7 @@ const Papel: React.FC<{s: ListaSlide}> = ({s}) => {
       </div>
       {s.nota ? (
         <div style={{position: 'absolute', left: 160, right: 60, bottom: 60, fontFamily: SERIF, fontWeight: 700, fontStyle: 'italic',
-          fontSize: 44, lineHeight: 1.2, color: '#b5462f', transform: 'rotate(-2deg)'}}>{s.nota}</div>
+          fontSize: 44, lineHeight: 1.2, color: '#b5462f', transform: 'rotate(-2deg)'}}>{serifText(s.nota, 44)}</div>
       ) : null}
     </div>
   );
