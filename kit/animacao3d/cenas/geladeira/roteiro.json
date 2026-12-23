@@ -1,0 +1,37 @@
+{
+ "titulo": "Dentro da geladeira (amostra técnica de 23/12/2026)",
+ "fim": 23.0,
+ "falas": {
+  "l1": {"inicio": 1.90, "arquivo": "1_leite_oi", "voz": "HReOQZPV9tH5iTEnSbGo", "texto": "[excited] Oi, gente! Cheguei! [giggles] Eu sou o leite!"},
+  "l2": {"inicio": 5.75, "arquivo": "2_velho_percebemos", "voz": "oSHjab50V5OS5WLcJC5j", "texto": "[deadpan] [slowly] Percebemos."},
+  "l3": {"inicio": 7.55, "arquivo": "3_cebola_en", "voz": "RGbeQtiShYRDVCrd9b9w", "texto": "[tired, grumpy] É o QUARTO leite da semana... [sighs] Ninguém nessa casa se fala!"},
+  "l4": {"inicio": 13.0, "arquivo": "4_pote_pelo_menos", "voz": "29Pm0vQJJRoVfMCsUKB6", "texto": "[melancholic, dramatic] Pelo menos você é o que tá escrito na embalagem..."},
+  "l5": {"inicio": 16.2, "arquivo": "5_leite_ue", "voz": "HReOQZPV9tH5iTEnSbGo", "texto": "[confused, curious] Ué... você não é sorvete?"},
+  "l6": {"inicio": 18.9, "arquivo": "6_pote_feijao_a", "voz": "29Pm0vQJJRoVfMCsUKB6", "texto": "[whispers, ashamed] Eu sou... [pause] [trembling voice] feijão.", "lufs": -19}
+ },
+ "tomadas": [["abre", 0.0, 1.75], ["leite", 1.75, 5.7], ["velhos", 5.7, 7.5], ["ceb1", 7.5, 10.75], ["ceb2", 10.75, 12.95],
+             ["pote1", 12.95, 16.3], ["leite2", 16.3, 18.8], ["pote2", 18.8, 20.62], ["pote3", 20.62, 23.0]],
+ "camera2d": {
+  "abre":   {"zoom": [1.00, 1.05], "centro": [0.50, 0.50]},
+  "leite":  {"zoom": [1.00, 1.11], "centro": [0.50, 0.47]},
+  "velhos": {"passeio": [0.10, 0.65]},
+  "ceb1":   {"zoom": [1.00, 1.09], "centro": [0.50, 0.52]},
+  "ceb2":   {"zoom": [1.12, 1.02], "centro": [0.42, 0.45]},
+  "pote1":  {"zoom": [1.00, 1.12], "centro": [0.50, 0.62]},
+  "leite2": {"zoom": [1.05, 1.09], "centro": [0.50, 0.46], "entrada": [0.22, 0.16]},
+  "pote2":  {"zoom": [1.00, 1.07], "centro": [0.50, 0.62]},
+  "pote3":  {"zoom": [1.02, 1.07], "centro": [0.50, 0.62], "entrada": [0.16, 0.60]}
+ },
+ "tremidas": [[0.93, 5], [1.52, 7]],
+ "cores": {"leite": [92, 178, 255], "velho": [225, 222, 205], "cebola": [240, 150, 205], "pote": [255, 170, 178]},
+ "legendas": [
+  ["l1", "leite", ["Oi,", "gente!"]], ["l1", "leite", ["Cheguei!"]], ["l1", "leite", ["Eu", "sou", "o", "leite!"]],
+  ["l2", "velho", ["Percebemos."]],
+  ["l3", "cebola", ["É", "o", "QUARTO", "leite", "da", "semana..."]], ["l3", "cebola", ["Ninguém", "nessa", "casa", "se", "fala!"]],
+  ["l4", "pote", ["Pelo", "menos", "você", "é", "o", "que"]], ["l4", "pote", ["tá", "escrito", "na", "embalagem..."]],
+  ["l5", "leite", ["Ué..."]], ["l5", "leite", ["você", "não", "é", "sorvete?"]],
+  ["l6", "pote", ["Eu", "sou..."]], ["l6", "pote", ["feijão."]]
+ ],
+ "efeitos": [["porta_abre", 0.02, -3], ["leite_desliza", 0.50, 0], ["porta_fecha", 1.22, -1], ["tampa_cello", 20.55, -1], ["zumbido", 1.5, -15], ["zumbido", 13.4, -15]],
+ "musica": ["musica", 0, -9]
+}

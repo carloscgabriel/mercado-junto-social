@@ -1,1 +1,7 @@
 kit/remotion/tools/haarcascade_frontalface_default.xml
+kit/animacao3d/ferramentas/
+kit/animacao3d/cenas/*/stills/
+kit/animacao3d/cenas/*/quadros*/
+kit/animacao3d/cenas/*/_tmp/
+kit/animacao3d/cenas/*/conf_*.jpg
+__pycache__/

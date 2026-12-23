@@ -1,0 +1,350 @@
+{
+ "1_leite_oi": {
+  "dur": 3.76,
+  "words": [
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.067
+   },
+   {
+    "text": "Oi,",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.28
+   },
+   {
+    "text": "gente!",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.88
+   },
+   {
+    "text": "Cheguei!",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.64
+   },
+   {
+    "text": "[giggles]",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.4
+   },
+   {
+    "text": "Eu",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "sou",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "o",
+    "type": "word",
+    "start": 2.84,
+    "end": 2.88
+   },
+   {
+    "text": "leite!",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.76
+   }
+  ]
+ },
+ "2_velho_percebemos": {
+  "dur": 1.84,
+  "words": [
+   {
+    "text": "[deadpan]",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.067
+   },
+   {
+    "text": "[slowly]",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.144
+   },
+   {
+    "text": "Percebemos.",
+    "type": "word",
+    "start": 0.16,
+    "end": 1.84
+   }
+  ]
+ },
+ "3_cebola_en": {
+  "dur": 5.36,
+  "words": [
+   {
+    "text": "[tired,",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.1
+   },
+   {
+    "text": "grumpy]",
+    "type": "word",
+    "start": 0.11,
+    "end": 0.14
+   },
+   {
+    "text": "É",
+    "type": "word",
+    "start": 0.15,
+    "end": 0.16
+   },
+   {
+    "text": "o",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.4
+   },
+   {
+    "text": "QUARTO",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.88
+   },
+   {
+    "text": "leite",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "da",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "semana...",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.6
+   },
+   {
+    "text": "[sighs]",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.152
+   },
+   {
+    "text": "Ninguém",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.76
+   },
+   {
+    "text": "nessa",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "casa",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.48
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.72
+   },
+   {
+    "text": "fala!",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.44
+   }
+  ]
+ },
+ "4_pote_pelo_menos": {
+  "dur": 3.36,
+  "words": [
+   {
+    "text": "[melancholic,",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.037
+   },
+   {
+    "text": "dramatic]",
+    "type": "word",
+    "start": 0.043,
+    "end": 0.068
+   },
+   {
+    "text": "Pelo",
+    "type": "word",
+    "start": 0.074,
+    "end": 0.24
+   },
+   {
+    "text": "menos",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.8
+   },
+   {
+    "text": "você",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "é",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "o",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "tá",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "escrito",
+    "type": "word",
+    "start": 2.04,
+    "end": 2.4
+   },
+   {
+    "text": "na",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.48
+   },
+   {
+    "text": "embalagem...",
+    "type": "word",
+    "start": 2.56,
+    "end": 3.36
+   }
+  ]
+ },
+ "5_leite_ue": {
+  "dur": 2.48,
+  "words": [
+   {
+    "text": "[confused,",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.133
+   },
+   {
+    "text": "curious]",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.336
+   },
+   {
+    "text": "Ué...",
+    "type": "word",
+    "start": 0.384,
+    "end": 0.72
+   },
+   {
+    "text": "você",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "text": "não",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "é",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "sorvete?",
+    "type": "word",
+    "start": 1.56,
+    "end": 2.48
+   }
+  ]
+ },
+ "6_pote_feijao_a": {
+  "dur": 3.04,
+  "words": [
+   {
+    "text": "[whispers,",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.11
+   },
+   {
+    "text": "ashamed]",
+    "type": "word",
+    "start": 0.12,
+    "end": 0.15
+   },
+   {
+    "text": "Eu",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "text": "sou...",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.0
+   },
+   {
+    "text": "[pause]",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.72
+   },
+   {
+    "text": "[trembling",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.874
+   },
+   {
+    "text": "voice]",
+    "type": "word",
+    "start": 1.886,
+    "end": 1.909
+   },
+   {
+    "text": "feijão.",
+    "type": "word",
+    "start": 1.92,
+    "end": 3.04
+   }
+  ]
+ }
+}
