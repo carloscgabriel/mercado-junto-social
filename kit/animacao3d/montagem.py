@@ -164,7 +164,10 @@ def audio(saida):
         fl.append('[sc]anullsink')
     # asetpts antes do atrim: sem ele, o ffmpeg 6.1 descarta o silêncio inicial e o som inteiro adianta (erro de 23/12/2026)
     fl.append(f'{fim}amix=inputs={n}:normalize=0,asetpts=N/SR/TB,apad,atrim=0:{FIM},afade=t=out:st={FIM - .35}:d=0.35,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[o]')
-    subprocess.check_call(['ffmpeg', '-v', 'error', '-y'] + sum((['-i', e] for e in ent), []) + ['-filter_complex', ';'.join(fl), '-map', '[o]', '-ac', '2', saida])
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y'] + sum((['-i', e] for e in ent), []) + ['-filter_complex', ';'.join(fl), '-map', '[o]', '-ac', '2', saida + '.wav'])
+    # o loudnorm de uma passada erra o alvo em até 2 LU: mede e corrige para -15 LUFS, com o pico em -2 dB
+    med = subprocess.run(['ffmpeg', '-hide_banner', '-i', saida + '.wav', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; lu = float(med[med.rindex('I:') + 2:].split()[0])
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', saida + '.wav', '-af', f'volume={-15 - lu:.2f}dB,alimiter=limit=0.79:attack=3:release=60:level=disabled', saida]); os.remove(saida + '.wav')
 
 
 if __name__ == '__main__':

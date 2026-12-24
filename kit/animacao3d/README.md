@@ -13,6 +13,8 @@ python3 montagem.py cenas/<peça> quadros - 24 quadros 0,3.2,8    # confere câm
 python3 montagem.py cenas/<peça> quadros /tmp/peca.mp4 24  # monta, põe a trilha e mede o som
 ```
 
+Para publicar, até 10 MB: `ffmpeg -i /tmp/peca.mp4 -c:v libx264 -preset veryfast -crf 24 -profile:v high -c:a copy -movflags +faststart saida.mp4`, e medir o som de novo no arquivo que vai ao ar.
+
 A montagem termina chamando `kit/conferir_som.py`, que mede no arquivo pronto onde cada fala começa. Se ele reprovar, o vídeo não serve.
 
 ## Arquivos
