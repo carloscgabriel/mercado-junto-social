@@ -56,6 +56,37 @@ def legenda(img, t):
     return img
 
 
+# ---------------------------------------------------------------- etiqueta e carimbo na tela
+def cartela(tipo, linhas, tam, giro):
+    """papel: etiqueta clara com faixa vermelha; carimbo: letras e moldura vermelhas, falhadas."""
+    f = ImageFont.truetype(f'{KIT}/fontes/baloo.ttf', tam)
+    lw = max(f.getlength(x) for x in linhas); w, h = int(lw + tam * 1.1), int(tam * 1.06 * len(linhas) + tam * .62); c = Image.new('RGBA', (w + 60, h + 60), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    if tipo == 'papel':
+        d.rounded_rectangle((36, 40, w + 36, h + 40), 16, fill=(10, 20, 30, 90)); d.rounded_rectangle((28, 28, w + 28, h + 28), 16, fill=(250, 245, 232, 255)); d.rounded_rectangle((28, 28, w + 28, 28 + tam * .30), 16, fill=(205, 58, 50, 255)); d.rectangle((28, 28 + tam * .16, w + 28, 28 + tam * .30), fill=(205, 58, 50, 255)); cor, y0 = (38, 36, 46, 255), 28 + tam * .30
+    else:
+        cor, y0 = (214, 36, 34, 255), 28 + tam * .12
+        d.rounded_rectangle((32, 32, w + 24, h + 24), 20, outline=cor, width=max(6, tam // 11)); d.rounded_rectangle((32 + tam // 5, 32 + tam // 5, w + 24 - tam // 5, h + 24 - tam // 5), 12, outline=cor, width=max(3, tam // 28))
+    for i, x in enumerate(linhas): d.text((28 + (w - f.getlength(x)) / 2, y0 + i * tam * 1.06 - (tam * .08 if tipo == 'papel' else -tam * .02)), x, font=f, fill=cor)
+    if tipo != 'papel':                                                          # falhas da tinta
+        a = np.asarray(c).copy(); r = np.random.default_rng(4); g = cv2.GaussianBlur(r.random(a.shape[:2]).astype(np.float32), (0, 0), 1.6); g2 = cv2.GaussianBlur(r.random(a.shape[:2]).astype(np.float32), (0, 0), 22)
+        k = np.clip((g - g.mean()) / g.std() * .5 + (g2 - g2.mean()) / g2.std() * .35 + 1.45, 0, 1); a[..., 3] = (a[..., 3] * k * .96).astype(np.uint8); fundo = Image.new('RGBA', c.size, (0, 0, 0, 0)); ImageDraw.Draw(fundo).rounded_rectangle((30, 30, w + 26, h + 26), 20, fill=(250, 245, 232, 232)); c = Image.alpha_composite(fundo, Image.fromarray(a))
+    return np.asarray(c.rotate(giro, Image.BICUBIC, expand=True))
+
+
+CART = [(e, cartela(e['tipo'], e['linhas'], e.get('tam', 96), e.get('giro', 0))) for e in R.get('cartelas', [])]
+
+
+def cartelas(img, t):
+    for e, c in CART:
+        a, b = e['de'], e['ate']
+        if not a <= t < b: continue
+        x = min(1, (t - a) / .11); s = (1 + .9 * (1 - x) ** 2) if e['tipo'] == 'carimbo' else 1 + .18 * math.sin(math.pi * x) * (1 - x * .5); op = min(1, x * 1.6) * min(1, (b - t) / .10 if e.get('some') else 1)
+        h, w = c.shape[:2]; r = cv2.resize(c, (int(w * s), int(h * s)), interpolation=cv2.INTER_LINEAR) if abs(s - 1) > .003 else c; h, w = r.shape[:2]
+        x0, y0 = int(e['x'] - w / 2), int(e['y'] - h / 2); xa, ya, xb, yb = max(0, x0), max(0, y0), min(W, x0 + w), min(H, y0 + h); q = r[ya - y0:yb - y0, xa - x0:xb - x0].astype(np.float32); al = q[..., 3:] / 255 * op
+        img[ya:yb, xa:xb] = (img[ya:yb, xa:xb].astype(np.float32) * (1 - al) + q[..., 2::-1] * al).astype(np.uint8)
+    return img
+
+
 # ---------------------------------------------------------------- quadros gravados e intermediários
 LINHA = sorted([(q / FPS_IN, f'{PASTA}/f_{q:04d}.png') for q in range(int(FIM * FPS_IN + 1e-6))] +
                [(int(f[-8:-4]) / 24, f) for f in glob.glob(f'{PASTA}_24/f_*.png')])
@@ -113,7 +144,7 @@ def quadro(i):
     if vig is None:
         yy, xx = np.mgrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W * .72)) ** 2 + ((yy - H / 2) / (H * .66)) ** 2)
         vig = cv2.merge([(255 * np.clip(1.06 - .34 * r ** 2.4, .55, 1)).astype(np.uint8)] * 3)
-    return legenda(cv2.multiply(o, vig, scale=1 / 255), t)
+    return legenda(cartelas(cv2.multiply(o, vig, scale=1 / 255), t), t)
 
 
 # ---------------------------------------------------------------- trilha

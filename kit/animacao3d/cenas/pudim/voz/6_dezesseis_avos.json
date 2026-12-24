@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "/tmp/fala.wav",
+    "duration": 1.92
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.01, "value": "X" },
+    { "start": 0.01, "end": 0.08, "value": "B" },
+    { "start": 0.08, "end": 0.17, "value": "A" },
+    { "start": 0.17, "end": 0.77, "value": "B" },
+    { "start": 0.77, "end": 0.91, "value": "C" },
+    { "start": 0.91, "end": 1.05, "value": "B" },
+    { "start": 1.05, "end": 1.15, "value": "D" },
+    { "start": 1.15, "end": 1.19, "value": "C" },
+    { "start": 1.19, "end": 1.33, "value": "G" },
+    { "start": 1.33, "end": 1.68, "value": "B" },
+    { "start": 1.68, "end": 1.92, "value": "X" }
+  ]
+}

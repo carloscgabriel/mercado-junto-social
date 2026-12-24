@@ -1,0 +1,203 @@
+{
+ "1_deixei_metade": {
+  "dur": 2.0,
+  "words": [
+   {
+    "text": "Deixei",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.66
+   },
+   {
+    "text": "metade.",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.5
+   }
+  ]
+ },
+ "2_quem_acaba_lava": {
+  "dur": 3.12,
+  "words": [
+   {
+    "text": "Quem",
+    "type": "word",
+    "start": 0.14,
+    "end": 0.28
+   },
+   {
+    "text": "acaba...",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.05
+   },
+   {
+    "text": "lava",
+    "type": "word",
+    "start": 1.98,
+    "end": 2.34
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "text": "forma.",
+    "type": "word",
+    "start": 2.5,
+    "end": 2.95
+   }
+  ]
+ },
+ "3_vai_que": {
+  "dur": 1.76,
+  "words": [
+   {
+    "text": "Vai",
+    "type": "word",
+    "start": 0.06,
+    "end": 0.4
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.58
+   },
+   {
+    "text": "alguém",
+    "type": "word",
+    "start": 0.62,
+    "end": 0.96
+   },
+   {
+    "text": "quer!",
+    "type": "word",
+    "start": 1.02,
+    "end": 1.42
+   }
+  ]
+ },
+ "4_um_quarto": {
+  "dur": 1.02,
+  "words": [
+   {
+    "text": "Um",
+    "type": "word",
+    "start": 0.14,
+    "end": 0.3
+   },
+   {
+    "text": "quarto.",
+    "type": "word",
+    "start": 0.34,
+    "end": 0.78
+   }
+  ]
+ },
+ "5_um_oitavo": {
+  "dur": 1.52,
+  "words": [
+   {
+    "text": "Um",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.36
+   },
+   {
+    "text": "oitavo.",
+    "type": "word",
+    "start": 0.4,
+    "end": 1.14
+   }
+  ]
+ },
+ "6_dezesseis_avos": {
+  "dur": 1.92,
+  "words": [
+   {
+    "text": "Um",
+    "type": "word",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "text": "dezesseis",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.0
+   },
+   {
+    "text": "avos.",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.62
+   }
+  ]
+ },
+ "7_tecnicamente": {
+  "dur": 2.56,
+  "words": [
+   {
+    "text": "Tecnicamente...",
+    "type": "word",
+    "start": 0.14,
+    "end": 1.22
+   },
+   {
+    "text": "ainda",
+    "type": "word",
+    "start": 1.5,
+    "end": 1.98
+   },
+   {
+    "text": "tem.",
+    "type": "word",
+    "start": 2.06,
+    "end": 2.36
+   }
+  ]
+ },
+ "8_consta_em_ata": {
+  "dur": 1.6,
+  "words": [
+   {
+    "text": "Consta",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "text": "em",
+    "type": "word",
+    "start": 0.58,
+    "end": 0.74
+   },
+   {
+    "text": "ata.",
+    "type": "word",
+    "start": 0.78,
+    "end": 1.3
+   }
+  ]
+ },
+ "9_quem_acaba": {
+  "dur": 1.52,
+  "words": [
+   {
+    "text": "Quem",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "text": "acaba...",
+    "type": "word",
+    "start": 0.38,
+    "end": 1.05
+   }
+  ]
+ }
+}

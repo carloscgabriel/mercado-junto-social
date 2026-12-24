@@ -1,0 +1,514 @@
+{
+ "titulo": "Consta em Ata, ep. 1: O último pudim",
+ "fim": 25.3,
+ "falas": {
+  "b1": {
+   "inicio": 1.12,
+   "arquivo": "1_deixei_metade",
+   "voz": "0cbJtWrvYRsXFL9VQf9b",
+   "texto": "[mouth full, chewing, lazy] Deixei metade."
+  },
+  "v1": {
+   "inicio": 3.05,
+   "arquivo": "2_quem_acaba_lava",
+   "voz": "HgkIge4RTFgkEuH0axAd",
+   "texto": "[solemn, like a judge reading the law] Quem acaba... [pause] lava a forma."
+  },
+  "c1": {
+   "inicio": 9.25,
+   "arquivo": "3_vai_que",
+   "voz": "fs3nd19KF2GO2hLTzkBm",
+   "texto": "[hopeful, innocent, sing-song] Vai que alguém quer!"
+  },
+  "v2": {
+   "inicio": 11.2,
+   "arquivo": "4_um_quarto",
+   "voz": "HgkIge4RTFgkEuH0axAd",
+   "texto": "[solemn] Um quarto."
+  },
+  "v3": {
+   "inicio": 12.3,
+   "arquivo": "5_um_oitavo",
+   "voz": "HgkIge4RTFgkEuH0axAd",
+   "texto": "[grave, more tense] Um oitavo.",
+   "lufs": -17
+  },
+  "v4": {
+   "inicio": 13.6,
+   "arquivo": "6_dezesseis_avos",
+   "voz": "HgkIge4RTFgkEuH0axAd",
+   "texto": "[whispers, extremely tense] Um dezesseis avos.",
+   "lufs": -19
+  },
+  "b2": {
+   "inicio": 15.4,
+   "arquivo": "7_tecnicamente",
+   "voz": "0cbJtWrvYRsXFL9VQf9b",
+   "texto": "[whispers, deadpan, smug] Tecnicamente... ainda tem.",
+   "lufs": -18
+  },
+  "v5": {
+   "inicio": 17.75,
+   "arquivo": "8_consta_em_ata",
+   "voz": "HgkIge4RTFgkEuH0axAd",
+   "texto": "[whispers, solemn] Consta em ata.",
+   "lufs": -18
+  },
+  "v6": {
+   "inicio": 22.2,
+   "arquivo": "9_quem_acaba",
+   "voz": "HgkIge4RTFgkEuH0axAd",
+   "texto": "[gentle, almost kind, trailing off] Quem acaba...",
+   "lufs": -17
+  }
+ },
+ "tomadas": [
+  [
+   "prato",
+   0,
+   1.1
+  ],
+  [
+   "bel",
+   1.1,
+   2.85
+  ],
+  [
+   "valdir",
+   2.85,
+   6.1
+  ],
+  [
+   "forma",
+   6.1,
+   7.6
+  ],
+  [
+   "trio",
+   7.6,
+   9.0
+  ],
+  [
+   "cida",
+   9.0,
+   11.1
+  ],
+  [
+   "quarto",
+   11.1,
+   12.25
+  ],
+  [
+   "oitavo",
+   12.25,
+   13.5
+  ],
+  [
+   "avos",
+   13.5,
+   15.25
+  ],
+  [
+   "lupa",
+   15.25,
+   17.45
+  ],
+  [
+   "ata",
+   17.45,
+   19.55
+  ],
+  [
+   "formiga",
+   19.55,
+   22.0
+  ],
+  [
+   "gentil",
+   22.0,
+   23.5
+  ],
+  [
+   "fim",
+   23.5,
+   25.3
+  ]
+ ],
+ "camera2d": {
+  "prato": {
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "centro": [
+    0.5,
+    0.6
+   ]
+  },
+  "bel": {
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centro": [
+    0.5,
+    0.42
+   ]
+  },
+  "valdir": {
+   "zoom": [
+    1.0,
+    1.11
+   ],
+   "centro": [
+    0.5,
+    0.45
+   ]
+  },
+  "forma": {
+   "zoom": [
+    1.02,
+    1.26
+   ],
+   "centro": [
+    0.42,
+    0.66
+   ],
+   "entrada": [
+    0.14,
+    0.16
+   ]
+  },
+  "trio": {
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centro": [
+    0.5,
+    0.5
+   ]
+  },
+  "cida": {
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centro": [
+    0.5,
+    0.5
+   ]
+  },
+  "quarto": {
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "centro": [
+    0.5,
+    0.52
+   ]
+  },
+  "oitavo": {
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "centro": [
+    0.5,
+    0.45
+   ]
+  },
+  "avos": {
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centro": [
+    0.52,
+    0.55
+   ]
+  },
+  "lupa": {
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centro": [
+    0.45,
+    0.62
+   ]
+  },
+  "ata": {
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "centro": [
+    0.5,
+    0.5
+   ]
+  },
+  "formiga": {
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "centro": [
+    0.5,
+    0.6
+   ]
+  },
+  "gentil": {
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "centro": [
+    0.5,
+    0.42
+   ]
+  },
+  "fim": {
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "centro": [
+    0.36,
+    0.8
+   ]
+  }
+ },
+ "tremidas": [
+  [
+   0.3,
+   6
+  ],
+  [
+   2.98,
+   5
+  ],
+  [
+   6.12,
+   7
+  ],
+  [
+   10.72,
+   6
+  ],
+  [
+   11.88,
+   7
+  ],
+  [
+   19.05,
+   11
+  ]
+ ],
+ "cores": {
+  "bel": [
+   255,
+   160,
+   105
+  ],
+  "valdir": [
+   140,
+   208,
+   255
+  ],
+  "cida": [
+   150,
+   238,
+   165
+  ]
+ },
+ "cartelas": [
+  {
+   "tipo": "papel",
+   "linhas": [
+    "O último pedaço",
+    "de pudim"
+   ],
+   "de": -1,
+   "ate": 1.1,
+   "x": 540,
+   "y": 292,
+   "tam": 100,
+   "giro": 2
+  },
+  {
+   "tipo": "carimbo",
+   "linhas": [
+    "CONSTA EM ATA"
+   ],
+   "de": 18.94,
+   "ate": 19.55,
+   "x": 540,
+   "y": 1330,
+   "tam": 128,
+   "giro": 8
+  }
+ ],
+ "legendas": [
+  [
+   "b1",
+   "bel",
+   [
+    "Deixei",
+    "metade."
+   ]
+  ],
+  [
+   "v1",
+   "valdir",
+   [
+    "Quem",
+    "acaba..."
+   ]
+  ],
+  [
+   "v1",
+   "valdir",
+   [
+    "lava",
+    "a",
+    "forma."
+   ]
+  ],
+  [
+   "c1",
+   "cida",
+   [
+    "Vai",
+    "que",
+    "alguém",
+    "quer!"
+   ]
+  ],
+  [
+   "v2",
+   "valdir",
+   [
+    "Um",
+    "quarto."
+   ]
+  ],
+  [
+   "v3",
+   "valdir",
+   [
+    "Um",
+    "oitavo."
+   ]
+  ],
+  [
+   "v4",
+   "valdir",
+   [
+    "Um",
+    "dezesseis",
+    "avos."
+   ]
+  ],
+  [
+   "b2",
+   "bel",
+   [
+    "Tecnicamente..."
+   ]
+  ],
+  [
+   "b2",
+   "bel",
+   [
+    "ainda",
+    "tem."
+   ]
+  ],
+  [
+   "v5",
+   "valdir",
+   [
+    "Consta",
+    "em",
+    "ata."
+   ]
+  ],
+  [
+   "v6",
+   "valdir",
+   [
+    "Quem",
+    "acaba..."
+   ]
+  ]
+ ],
+ "efeitos": [
+  [
+   "tchac",
+   0.17,
+   5
+  ],
+  [
+   "surge",
+   2.8,
+   -3
+  ],
+  [
+   "cello",
+   6.02,
+   -2
+  ],
+  [
+   "gota",
+   6.59,
+   4
+  ],
+  [
+   "gole",
+   8.0,
+   2
+  ],
+  [
+   "tchac",
+   10.59,
+   5
+  ],
+  [
+   "tchac",
+   11.75,
+   5
+  ],
+  [
+   "caneta_c",
+   12.25,
+   -6
+  ],
+  [
+   "caneta_c",
+   13.18,
+   -6
+  ],
+  [
+   "carimbo",
+   18.79,
+   3
+  ],
+  [
+   "passinhos",
+   20.07,
+   -4
+  ],
+  [
+   "gota",
+   24.009999999999998,
+   5
+  ]
+ ],
+ "musica": [
+  "musica",
+  0,
+  -8
+ ]
+}
