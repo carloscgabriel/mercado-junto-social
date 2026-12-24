@@ -26,7 +26,7 @@ A montagem termina chamando `kit/conferir_som.py`, que mede no arquivo pronto on
 | `facetado.py` | O visual facetado: `tinta` (cor em três tons), `aneis`, `bola`, `bloco`, `tubo`, `fio`, `letra`, e `dois_ossos` para braço e polegar |
 | `atuacao.py` | Movimento por quadros-chave em função do tempo: `K`, `KM` (matrizes), `bate`, `mola`, `vida`, `atraso` |
 | `elenco.py` | Os personagens de "Consta em Ata" (`valdir`, `bel`, `cida`, `Formiga`), com braços, mãos articuladas e pegadas |
-| `casa.py` | A cozinha, a luz e os objetos da série: prato, fatia, forma, faca, colher, caneta, lupa, pinça, régua, prancheta |
+| `casa.py` | A cozinha, a luz e os objetos da série: prato, fatia, forma, esponja, detergente, faca, colher, caneta, lupa, pinça, régua, prancheta |
 | `cenas/<peça>/cena.py` | Cenário, personagens e atuação da peça: `TOMADAS_3D`, `monta()`, `atua(t, q)` |
 | `cenas/<peça>/roteiro.json` | Tempos, falas, legendas, câmera 2D e sons |
 | `cenas/<peça>/voz/` | `<fala>.mp3`, `<fala>.json` (bocas) e `tempos.json` (início e fim de cada palavra) |

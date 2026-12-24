@@ -17,7 +17,7 @@
   ]
  },
  "2_quem_acaba_lava": {
-  "dur": 3.12,
+  "dur": 3.08,
   "words": [
    {
     "text": "Quem",
@@ -38,16 +38,16 @@
     "end": 2.34
    },
    {
-    "text": "a",
+    "text": "o",
     "type": "word",
     "start": 2.36,
-    "end": 2.48
+    "end": 2.46
    },
    {
-    "text": "forma.",
+    "text": "prato.",
     "type": "word",
-    "start": 2.5,
-    "end": 2.95
+    "start": 2.48,
+    "end": 2.92
    }
   ]
  },

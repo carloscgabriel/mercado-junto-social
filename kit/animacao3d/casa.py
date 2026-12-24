@@ -9,7 +9,7 @@ from mathutils import Matrix, Euler
 def materiais_casa():
     for k, h, r, b in (('mesa', '#b9794a', .5, .35), ('mesa2', '#8a5230', .6, .2), ('parede', '#2f6f78', .8, .15), ('azulejo', '#e9e2cf', .35, .5), ('gelad', '#e7dcc4', .4, .5), ('puxador', '#a9a294', .3, .6),
                        ('madeira', '#a8693a', .6, .25), ('azul_p', '#3f78c2', .4, .4), ('ima', '#d8453b', .4, .4), ('prato', '#f4f1ea', .25, .6), ('metal', '#aeb6bd', .32, .7), ('queimado', '#2a130b', .22, .8),
-                       ('cabo', '#c23a34', .4, .4), ('quadro', '#7b4a2c', .6, .3), ('regua', '#e9b93a', .4, .4), ('calda', '#c4571a', .08, .9), ('aro', '#2c2a33', .35, .5), ('lamina', '#d5dbe0', .16, .9)):
+                       ('cabo', '#c23a34', .4, .4), ('quadro', '#7b4a2c', .6, .3), ('regua', '#e9b93a', .4, .4), ('calda', '#c4571a', .08, .9), ('espuma', '#ffd42e', .9, .1), ('fibra', '#1f9d55', .95, .1), ('poro', '#c98a12', .95, .05), ('bolha', '#ffffff', .12, .8), ('deterg', '#3fae6a', .12, .8), ('aro', '#2c2a33', .35, .5), ('lamina', '#d5dbe0', .16, .9)):
         tinta(k, h, r, b, .55 if k in ('metal', 'lamina') else 0.)
     m, n, l = novo_mat('vidro'); n.clear(); o = n.new('ShaderNodeOutputMaterial'); mx = n.new('ShaderNodeMixShader'); mx.inputs[0].default_value = .14
     a, b = n.new('ShaderNodeBsdfTransparent'), n.new('ShaderNodeBsdfGlossy'); a.inputs[0].default_value = (.86, .96, 1, 1); b.inputs['Roughness'].default_value = .08
@@ -105,8 +105,58 @@ def forma(loc=(0, 0, 0), esc=1.):
     return p
 
 
-def gota(nome='gota'):
-    g = bola(nome, .05, 'calda', None, (0, 0, 0), (.8, .8, 1.35), 1); g.rotation_euler = (0, 0, 0); return g
+DOBRA = (-.20, .60)          # canto caído da esponja, de onde pinga a gota
+
+
+def _cai(x, z):
+    """Quanto a esponja velha se curva para a frente e para baixo naquele ponto."""
+    a = max(0, min(1, (z - .34) / .28)) ** 2; b = max(0, min(1, (.16 - x) / .36)); return a * (.05 + .17 * b), a * b * .10
+
+
+def ponta_da_esponja(o):
+    """Onde a gota nasce, no mundo."""
+    x, z = DOBRA; dy, dz = _cai(x, z); return Matrix.Translation(o.location) @ o.rotation_euler.to_matrix().to_4x4() @ (Vector((x + .02, -.10 - dy, z - dz - .015)) * o.scale.x)
+
+
+def esponja(loc=(0, 0, 0), esc=1.):
+    """Esponja de louça velha, em pé: espuma amarela na frente, fibra verde atrás, um canto caído."""
+    p = vazio('esponja', None, loc); p.scale = (esc,) * 3; r = random.Random(9); nx, nz = 5, 7
+    def camada(nome, y0, y1, cor, folga, jit):
+        v, f = [], []
+        for k in range(nz + 1):
+            for i in range(nx + 1):
+                x, z = (-.21 + .42 * i / nx) * folga, .62 * k / nz; canto = .022 if i in (0, nx) and k in (0, nz) else 0
+                for y in (y0, y1):
+                    dy, dz = _cai(x, z); jj = lambda: (r.random() - .5) * jit
+                    v.append((x * (1 - canto * 3) + jj(), y - dy + (jj() if y == y0 else 0), max(0, z - dz + (canto if k == 0 else -canto) + (jj() if k else 0))))
+        q = lambda i, k, l: (k * (nx + 1) + i) * 2 + l
+        for k in range(nz):
+            for i in range(nx):
+                a, b, c, d = (q(i, k, 0), q(i + 1, k, 0), q(i + 1, k + 1, 0), q(i, k + 1, 0)); f += [(a, b, c), (a, c, d)] if (i + k) % 2 else [(a, b, d), (b, c, d)]
+                a, b, c, d = (q(i, k, 1), q(i + 1, k, 1), q(i + 1, k + 1, 1), q(i, k + 1, 1)); f += [(d, c, b, a)]
+        for k in range(nz): f += [(q(0, k, 1), q(0, k, 0), q(0, k + 1, 0), q(0, k + 1, 1)), (q(nx, k, 0), q(nx, k, 1), q(nx, k + 1, 1), q(nx, k + 1, 0))]
+        for i in range(nx): f += [(q(i, 0, 1), q(i + 1, 0, 1), q(i + 1, 0, 0), q(i, 0, 0)), (q(i, nz, 0), q(i + 1, nz, 0), q(i + 1, nz, 1), q(i, nz, 1))]
+        faces(obj(nome, malha(nome, v, f), M[cor], p), cor, 3)
+    camada('es1', -.10, .11, 'espuma', 1., .008); camada('es2', .108, .205, 'fibra', 1.03, .022)
+    for i in range(60):                                                          # poros, na frente e nas laterais
+        t = r.choice((.008, .011, .015, .020)); z = r.uniform(.05, .56)
+        if i % 2: x = r.uniform(-.18, .18); dy, dz = _cai(x, z); bola('ep', t, 'poro', p, (x, -.1005 - dy, z - dz), (1.15, .25, 1), 0, 0, 8, 5).rotation_euler = (0, 0, 0)
+        else: x = r.choice((-.21, .21, .21)); dy, dz = _cai(x, z); bola('ep', t, 'poro', p, (x, r.uniform(-.07, .08) - dy, z - dz), (.25, 1.15, 1), 0, 0, 8, 5).rotation_euler = (0, 0, 0)
+    for x, z, t in ((.09, .15, .046), (.14, .21, .024)):                          # calda que nunca saiu
+        dy, dz = _cai(x, z); bola('em', t, 'caramelo', p, (x, -.101 - dy, z - dz), (1.3, .20, 1), 2, .1)
+    for i in range(22):                                                          # espuma no pé
+        a = r.uniform(-3.3, .2); k = r.uniform(.95, 1.25); bola('eb', r.uniform(.012, .034), 'bolha', p, (.25 * k * math.cos(a), .15 * k * math.sin(a) - .02, .012), (1, 1, .85), i, 0, 9, 6)
+    return p
+
+
+def detergente(loc=(0, 0, 0), esc=1.):
+    p = vazio('detergente', None, loc); p.scale = (esc,) * 3
+    aneis('d1', [(0, .15, -.10, .10), (.04, .17, -.115, .115), (.42, .165, -.11, .11), (.58, .11, -.08, .08), (.66, .055, -.05, .05)], 'deterg', p, n=10); aneis('d2', [(.10, .172, -.118, .118), (.34, .169, -.115, .115)], 'papel', p, n=10, fecha=(False, False))
+    aneis('d3', [(.66, .06, -.055, .055), (.76, .055, -.05, .05), (.80, .025, -.025, .025), (.86, .02, -.02, .02)], 'ima', p, n=8); return p
+
+
+def gota(nome='gota', cor='calda'):
+    g = bola(nome, .05, cor, None, (0, 0, 0), (.8, .8, 1.35), 1); g.rotation_euler = (0, 0, 0); return g
 
 
 # ---------------------------------------------------------------- objetos de mão

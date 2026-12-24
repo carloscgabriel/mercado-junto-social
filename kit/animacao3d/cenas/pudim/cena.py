@@ -10,7 +10,7 @@ TOMADAS_3D = {
     'prato':   dict(pos=(.10, -4.05, 1.95), alvo=(0, -.75, .62), lente=50, foco=3.05, fstop=1.6),
     'bel':     dict(pos=(.42, -3.75, 1.42), alvo=(.03, -.05, 1.10), lente=52, foco=3.45, fstop=1.0),
     'valdir':  dict(pos=(-.30, -4.0, 1.95), alvo=(.13, .6, 2.02), lente=48, foco=4.2, fstop=.9),
-    'forma':   dict(pos=(-.35, -4.75, .36), alvo=(.06, -1.0, .66), lente=52, foco=3.0, fstop=1.4),
+    'esponja': dict(pos=(-.35, -4.75, .36), alvo=(.06, -1.0, .66), lente=52, foco=3.0, fstop=1.4),
     'trio':    dict(pos=(0, -6.9, 2.25), alvo=(0, 0, 1.46), lente=52, foco=6.7, fstop=1.6),
     'cida':    dict(pos=(-.30, -4.5, 1.75), alvo=(.02, -.2, .98), lente=50, foco=4.2, fstop=1.6),
     'quarto':  dict(pos=(.05, -2.75, 2.75), alvo=(.0, -1.20, .12), lente=50, foco=2.95, fstop=1.6),
@@ -31,12 +31,12 @@ RO = .55                     # a fatia fica de viés no prato, para a lâmina ap
 
 def monta():
     materiais(); materiais_casa(); cozinha(); luzes(); camera()
-    O.update(V=valdir(), B=bel(), C=cida(), FG=Formiga(), pr=prato(PE), fo=forma(), pa=prancheta(), fa=faca(), co=colher(), lu=lupa(), ca=caneta(), pi=pinca(), re=regua(), go=gota(), go2=gota('gota2'))
+    O.update(V=valdir(), B=bel(), C=cida(), FG=Formiga(), pr=prato(PE), es=esponja(), de=detergente(), pa=prancheta(), fa=faca(), co=colher(), lu=lupa(), ca=caneta(), pi=pinca(), re=regua(), go=gota('gota', 'gota'))
     O['m1'] = fatia('m1', .42); O['m2'] = fatia('m2', .42); O['q1'] = fatia('q1', .24); O['q2'] = fatia('q2', .24); O['r1'] = fatia('r1', .16, None, 2, 2); O['r2'] = fatia('r2', .16, None, 2, 2)
     O['far'] = vazio('far'); bloco('fa1', .085, .08, .075, 'pudim', O['far'], (0, 0, .037), (0, 0, .4), .9, .012); bloco('fa2', .080, .074, .018, 'caramelo', O['far'], (0, 0, .080), (0, 0, .4), 1, .004)
     O['far2'] = vazio('far2'); bloco('fb1', .045, .045, .045, 'pudim', O['far2'], (0, 0, 0), (.3, .2, .4), .9, .008); bloco('fb2', .042, .042, .012, 'caramelo', O['far2'], (.006, .007, .027), (.3, .2, .4), 1, .003)
     O['fag'] = vazio('fag'); bloco('fg1', .24, .16, .21, 'pudim', O['fag'], (0, 0, 0), (.05, .1, .35), .9, .03); bloco('fg2', .225, .15, .045, 'caramelo', O['fag'], (.01, 0, .115), (.05, .1, .35), 1, .01)
-    O['poca'] = aneis('poca', [(0, .13, -.12, .13), (.008, .10, -.10, .10)], 'caramelo', None, n=9)
+    O['poca'] = aneis('poca', [(0, .13, -.12, .13), (.008, .10, -.10, .10)], 'gota', None, n=9)
 
 
 # ---------------------------------------------------------------- ajudas de atuação
@@ -99,8 +99,8 @@ def bel_mao_no_rosto(B, aperta=0.):
 
 
 def prato_(t):
-    mostra('B', 'pr', 'm1', 'm2', 'fa', 'co', 'fo'); luz(mesa=110)
-    B = O['B']; tc = TCHAC[0]; O['fo'].location = (1.25, -.55, 0); O['fo'].scale = (.88,) * 3
+    mostra('B', 'pr', 'm1', 'm2', 'fa', 'co'); luz(mesa=110)
+    B = O['B']; tc = TCHAC[0]
     abre = K(t, (.62, 0), (.98, 1, 'o'))
     v = vida(t, 1)
     B.pose((BL[0], BL[1], BL[2] + bate(t, tc - .06, .3, -.03)), (.10 + v[0] + K(t, (.5, 0), (1.0, .07)), 0, 0), (K(t, (0, .20), (.55, .20), (1.05, -.06)), .05, v[1]), ombros=(K(t, (0, .05), (tc, 0, 'i')), K(t, (.5, 0), (1, .05))),
@@ -126,7 +126,7 @@ def prato_(t):
 
 
 def bel_(t):
-    mostra('B', 'co', 'pr', 'm1', 'fo'); luz(); B = O['B']; O['fo'].location = (1.25, -.55, 0); O['fo'].scale = (.88,) * 3
+    mostra('B', 'co', 'pr', 'm1'); luz(); B = O['B']
     arruma(O['m1'], (PE[0], PE[1], .05), RO, -.21, .035, -.03); O['m1'].scale = (1,) * 3
     v = vida(t, 2); mast = math.sin((t - 1.1) * 15.5) * K(t, (1.1, 1), (1.7, .7), (2.35, 1))      # mastiga
     f = fala('b1', t, .62, .75); ac = bate(t, 1.52, .26) + bate(t, 2.08, .34)
@@ -158,7 +158,7 @@ def valdir_(t):
            olhar=(K(t, (3.0, -.10), (4.40, -.10), (4.56, .72, 'o'), (5.00, .74), (5.10, -.05, 'o')), K(t, (3.0, .0), (4.4, .0), (4.56, -.52, 'o'), (5.0, -.5), (5.1, .0, 'o'))),
            palp=palp(K(t, (2.85, .22), (3.3, .30), (4.2, .40), (4.6, .26), (5.08, .34), (6.0, .42)), t, 3.16, 4.40, 5.90), sobr=(K(t, (2.85, .10), (3.3, .04), (4.3, .02), (5.0, .0), (5.5, .045)), K(t, (3.0, -.12), (4.3, -.20), (5.05, -.34))), boca=f, curva=-.10, repouso=(.56, .03, -.24))
     B = prancheta_em(V.T @ Vector((-.40, -.56, -.44 + v[2])), (-.12, -1, .16), (.05, .16, 1)); poe(O['pa'], B); prende(V, B)
-    # dedo erguido, como quem jura; na pausa desce e aponta a forma
+    # dedo erguido, como quem jura; na pausa desce e aponta a esponja
     al = V.T @ Vector((.60, -.48, .30)); sac = .075 * bate(t, 3.62, .34) + .045 * bate(t, 3.24, .26)
     H = KM(t, (2.85, mao_em(al - Vector((0, 0, .25)), (0, -.1, 1), (-.25, -1, 0))), (3.18, mao_em(al, (-.06, -.12, 1), (-.30, -1, 0)), 'b'), (4.0, mao_em(al, (-.05, -.10, 1), (-.30, -1, 0))), (4.35, mao_em(al + Vector((.02, .06, .07)), (.02, .05, 1), (-.30, -1, 0))),
            (5.05, mao_em(V.T @ Vector((.46, -.86, -.22)), (.62, -.62, -.42), (-.55, -.1, -.9)), 'o'), (6.1, mao_em(V.T @ Vector((.47, -.88, -.25)), (.62, -.62, -.47), (-.55, -.1, -.9))))
@@ -170,20 +170,21 @@ def KM_dobra(t):
 
 
 def pinga(t, t0, t1, chao=.02, k=.85):
-    """Gota que engorda na ponta do escorrido, cai em t1 e vira uma pocinha. Devolve quando bate no chão."""
-    p = ponta_da_forma(O['fo']) + Vector((0, -.02, 0)); k *= O['fo'].scale.x; g = O['go']; cr = K(t, (t0, .45), (t1, 1.2)); q = max(0, t - t1); z = p.z - .05 * cr * k - 5.2 * q * q
+    """Gota que engorda no canto da esponja, cai em t1 e vira uma pocinha. Devolve quando bate no chão."""
+    p = ponta_da_esponja(O['es']); k *= O['es'].scale.x; g = O['go']; cr = K(t, (t0, .45), (t1, 1.2)); q = max(0, t - t1); z = p.z - .05 * cr * k - 5.2 * q * q
     e = 1 + min(.55, q * 3.2); g.location = (p.x, p.y, z if z > chao else -.4); g.scale = (.8 * cr * k / e ** .5, .8 * cr * k / e ** .5, 1.35 * cr * k * e)
     tb = t1 + math.sqrt((p.z - .1) / 5.2); s = K(t, (tb, .01), (tb + .09, .8, 'o'), (tb + .4, 1)); O['poca'].location = (p.x, p.y - .02, 0 if t > tb else -.1); O['poca'].scale = (s, s, 1); return tb
 
 
-def forma_(t):
-    mostra('fo', 'go', 'poca'); luz(key=95, fill=8, rim=1500, rim2=1300, mesa=260, amb=.06); O['fo'].location = (.05, -1.0, 0); O['fo'].scale = (1.25,) * 3; pinga(t, 6.10, 6.62)
+def esponja_(t):
+    mostra('es', 'de', 'go', 'poca'); luz(key=430, fill=260, rim=1300, rim2=900, mesa=120, amb=.08); O['es'].location = (.02, -1.2, 0); O['es'].rotation_euler = (0, 0, -.98); O['es'].scale = (1.7,) * 3; O['de'].location = (.78, -.35, 0); O['de'].scale = (1.5,) * 3
+    pinga(t, 6.10, 6.55, k=.6)
 
 
 def trio_(t):
-    mostra('V', 'B', 'C', 'pr', 'm1', 'fo', 'co', 'pa', 'fa'); luz(); poe(O['fa'], eixos((.20, -.88, .03), (-.75, -.62, 0), (.6, -.8, 0))); V, B, C = O['V'], O['B'], O['C']
-    O['fo'].location = (.76, -1.62, 0); O['fo'].scale = (.80,) * 3; O['pr'].location = (-.36, -1.45, 0); arruma(O['m1'], (-.36, -1.45, .05), RO, -.21, .035, -.03); O['m1'].scale = (1,) * 3
-    def vira(t, a): return K(t, (8.02 + a, 0), (8.30 + a, 1, 's'))              # da forma para o prato, um atrás do outro
+    mostra('V', 'B', 'C', 'pr', 'm1', 'es', 'co', 'pa', 'fa'); luz(); poe(O['fa'], eixos((.20, -.88, .03), (-.75, -.62, 0), (.6, -.8, 0))); V, B, C = O['V'], O['B'], O['C']
+    O['es'].location = (.72, -1.62, 0); O['es'].rotation_euler = (0, 0, -.95); O['es'].scale = (.95,) * 3; O['pr'].location = (-.36, -1.45, 0); arruma(O['m1'], (-.36, -1.45, .05), RO, -.21, .035, -.03); O['m1'].scale = (1,) * 3
+    def vira(t, a): return K(t, (8.02 + a, 0), (8.30 + a, 1, 's'))              # da esponja para o prato, um atrás do outro
     v1, v2, v3 = vida(t, 1), vida(t, 2), vida(t, 3)
     a = vira(t, .0); ol = lambda f, p, x: tuple(m + (n - m) * K(x, (0, 0), (.7, 1)) for m, n in zip(f, p))
     V.pose((-.06, .90, 1.86), (.10, 0, .04), (.20, 0, lerp(.42, -.10, a) + v3[0]), ombros=(0, .04), olhar=ol((.55, -.50), (-.10, -.80), a), palp=palp(.34, t, 8.10), sobr=(.02, -.26), repouso=(.52, .03, -.24), solto=(0, mola(t, 8.2, .2, 11, 2.5), 0))
@@ -203,7 +204,7 @@ def KM_v(t, a, b, t0, t1):
 
 
 def cida_(t):
-    mostra('C', 'pr', 'm1', 'q1', 'q2', 'fa', 'fo'); luz(mesa=90); C = O['C']; tc = TCHAC[1]; O['pr'].location = PE; O['fo'].location = (1.30, -.45, 0); O['fo'].scale = (.88,) * 3
+    mostra('C', 'pr', 'm1', 'q1', 'q2', 'fa'); luz(mesa=90); C = O['C']; tc = TCHAC[1]; O['pr'].location = PE
     esconde(O['m1'], True); v = vida(t, 4); f = fala('c1', t, .95, .95)
     ac = bate(t, 9.30, .24) + bate(t, 9.92, .26) + 1.3 * bate(t, 10.32, .42); sor = K(t, (10.45, 0), (10.9, 1))
     cb = lambda x: (K(x, (9.0, .22), (9.30, .02, 'o'), (10.3, -.06), (10.72, .02)), K(x, (9.0, .0), (9.35, -.10), (9.95, .08), (10.4, .15), (10.72, .12)), K(x, (9.0, -.10), (9.30, -.10), (10.4, -.18)))
@@ -310,24 +311,24 @@ def gentil_(t):
 
 
 def fim_(t):
-    mostra('fo', 'FG', 'go', 'poca'); luz(key=230, fill=40, rim=1300, rim2=1100, mesa=60, amb=.16); G = O['FG']; O['fo'].location = (.52, .30, 0); O['fo'].scale = (2.1,) * 3
-    # olha a forma lá em cima, a gota cai, o farelo escorrega, e ela encara a câmera
+    mostra('es', 'FG', 'go', 'poca'); luz(key=420, fill=260, rim=1200, rim2=900, mesa=60, amb=.14); G = O['FG']; O['es'].location = (.36, -.45, 0); O['es'].rotation_euler = (0, 0, -.98); O['es'].scale = (2.35,) * 3
+    # olha a esponja lá em cima, a gota cai, o farelo escorrega, e ela encara a câmera
     s = K(t, (23.25, 0), (23.62, 1), (24.26, 1), (24.42, 0)); cam = K(t, (24.26, 0), (24.42, 1, 'b')); G.anda((-.12, -2.05, .02 * bate(t, 24.26, .18)), K(t, (23.05, .85), (23.25, .85), (23.62, 1.15), (24.26, 1.15), (24.42, .12, 'b')), .50, .1, cabeca=-.24 * s, olhar=(.40 * s, .85 * s - .05 * cam),
         antena=(K(t, (23.5, 0), (23.8, .5), (24.4, .5), (24.6, -.35)), K(t, (23.5, 0), (23.8, .55), (24.45, .55), (24.7, -.4))), palp=palp(K(t, (23.2, .15), (23.6, 0), (24.4, .0), (24.7, .10)), t, 23.28, 24.27), repouso=(K(t, (23.25, .7), (23.7, .42), (24.42, .55)), K(t, (23.25, .04), (23.7, .22), (24.26, .22), (24.42, .03)), K(t, (23.25, .2), (23.7, -.4), (24.42, -.5))))
     c = K(t, (23.82, 0), (24.02, 1, 'i')); q = max(0, t - 24.02); G.carga.location = (-.20 * c, .16 * c, .685 - .06 * c - 9 * q * q); G.carga.rotation_euler = (.5 * c, -.9 * c - 3 * q, 0); G.raiz.location.z += .012 * mola(t, 24.02, 1, 30, 8)
     if .685 - .06 * c - 9 * q * q < .05: G.carga.location = (-.34, .22, .07); G.carga.rotation_euler = (.2, .1, .4)
-    pinga(t, 23.05, 23.52, k=.55)
+    pinga(t, 23.05, 23.42, k=.40)
 
 
 # giro do punho em volta de cada cabo (Gente.melhor_giro ajuda a achar)
 GI = dict(faca0=3.32, faca1=3.0, faca2=3.6, co_a=3.3, co_b=3.6, co_c=4.1, co_d=5.24, co_t=5.35, co_q=0., caneta=2.5, pinca=3.3, lupa=3.6)
-CENAS = dict(prato=prato_, bel=bel_, valdir=valdir_, forma=forma_, trio=trio_, cida=cida_, quarto=quarto_, oitavo=oitavo_, avos=avos_, lupa=lupa_, ata=lupa_, formiga=lambda t: formiga_(t - D), gentil=lambda t: gentil_(t - D), fim=lambda t: fim_(t - D))
+CENAS = dict(prato=prato_, bel=bel_, valdir=valdir_, esponja=esponja_, trio=trio_, cida=cida_, quarto=quarto_, oitavo=oitavo_, avos=avos_, lupa=lupa_, ata=lupa_, formiga=lambda t: formiga_(t - D), gentil=lambda t: gentil_(t - D), fim=lambda t: fim_(t - D))
 
 
 def atua(t, q):
     nome = tomada(t)[0]
     for g in ('V', 'B', 'C'): O[g].aviso.clear()
-    CENAS[nome](t); O['V'].suor.scale = (1, .8, 1.5) if nome in ('oitavo', 'avos') else (.001,) * 3; enquadra(t, TOMADAS_3D); bpy.context.scene.view_settings.exposure = dict(forma=.05, fim=.30).get(nome, .55)
+    CENAS[nome](t); O['V'].suor.scale = (1, .8, 1.5) if nome in ('oitavo', 'avos') else (.001,) * 3; enquadra(t, TOMADAS_3D); bpy.context.scene.view_settings.exposure = dict(esponja=.10, fim=.30).get(nome, .55)
 
 
 if __name__ == '__main__': rodar(globals())

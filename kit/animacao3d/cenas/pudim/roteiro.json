@@ -12,7 +12,7 @@
    "inicio": 3.05,
    "arquivo": "2_quem_acaba_lava",
    "voz": "HgkIge4RTFgkEuH0axAd",
-   "texto": "[solemn, like a judge reading the law] Quem acaba... [pause] lava a forma."
+   "texto": "[solemn, like a judge reading the law] Quem acaba... [pause] lava o prato."
   },
   "c1": {
    "inicio": 9.25,
@@ -79,7 +79,7 @@
    6.1
   ],
   [
-   "forma",
+   "esponja",
    6.1,
    7.6
   ],
@@ -165,14 +165,14 @@
     0.45
    ]
   },
-  "forma": {
+  "esponja": {
    "zoom": [
-    1.02,
-    1.26
+    1.0,
+    1.2
    ],
    "centro": [
-    0.42,
-    0.66
+    0.12,
+    0.62
    ],
    "entrada": [
     0.14,
@@ -372,8 +372,8 @@
    "valdir",
    [
     "lava",
-    "a",
-    "forma."
+    "o",
+    "prato."
    ]
   ],
   [
@@ -462,7 +462,7 @@
   ],
   [
    "gota",
-   6.59,
+   6.77,
    4
   ],
   [
@@ -502,7 +502,7 @@
   ],
   [
    "gota",
-   24.009999999999998,
+   24.16,
    5
   ]
  ],
