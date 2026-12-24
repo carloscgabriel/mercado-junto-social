@@ -9,7 +9,7 @@ from mathutils import Matrix, Euler
 def materiais_casa():
     for k, h, r, b in (('mesa', '#b9794a', .5, .35), ('mesa2', '#8a5230', .6, .2), ('parede', '#2f6f78', .8, .15), ('azulejo', '#e9e2cf', .35, .5), ('gelad', '#e7dcc4', .4, .5), ('puxador', '#a9a294', .3, .6),
                        ('madeira', '#a8693a', .6, .25), ('azul_p', '#3f78c2', .4, .4), ('ima', '#d8453b', .4, .4), ('prato', '#f4f1ea', .25, .6), ('metal', '#aeb6bd', .32, .7), ('queimado', '#2a130b', .22, .8),
-                       ('cabo', '#c23a34', .4, .4), ('quadro', '#7b4a2c', .6, .3), ('regua', '#e9b93a', .4, .4), ('calda', '#c4571a', .08, .9), ('espuma', '#ffd42e', .9, .1), ('fibra', '#1f9d55', .95, .1), ('poro', '#c98a12', .95, .05), ('bolha', '#ffffff', .12, .8), ('deterg', '#3fae6a', .12, .8), ('aro', '#2c2a33', .35, .5), ('lamina', '#d5dbe0', .16, .9)):
+                       ('cabo', '#c23a34', .4, .4), ('quadro', '#7b4a2c', .6, .3), ('regua', '#e9b93a', .4, .4), ('calda', '#c4571a', .08, .9), ('espuma', '#ffd42e', .9, .1), ('fibra', '#1f9d55', .95, .1), ('poro', '#c98a12', .95, .05), ('bolha', '#ffffff', .12, .8), ('deterg', '#3fae6a', .12, .8), ('pedra', '#8b96a0', .35, .5), ('pedra2', '#6d7882', .4, .4), ('aro', '#2c2a33', .35, .5), ('lamina', '#d5dbe0', .16, .9)):
         tinta(k, h, r, b, .55 if k in ('metal', 'lamina') else 0.)
     m, n, l = novo_mat('vidro'); n.clear(); o = n.new('ShaderNodeOutputMaterial'); mx = n.new('ShaderNodeMixShader'); mx.inputs[0].default_value = .14
     a, b = n.new('ShaderNodeBsdfTransparent'), n.new('ShaderNodeBsdfGlossy'); a.inputs[0].default_value = (.86, .96, 1, 1); b.inputs['Roughness'].default_value = .08
@@ -147,6 +147,16 @@ def esponja(loc=(0, 0, 0), esc=1.):
     for i in range(22):                                                          # espuma no pé
         a = r.uniform(-3.3, .2); k = r.uniform(.95, 1.25); bola('eb', r.uniform(.012, .034), 'bolha', p, (.25 * k * math.cos(a), .15 * k * math.sin(a) - .02, .012), (1, 1, .85), i, 0, 9, 6)
     return p
+
+
+def pia():
+    """Bancada de pedra com torneira, no lugar da mesa. Quem usa esconde a mesa."""
+    p = vazio('pia'); bloco('pi1', 6.6, 3.5, .16, 'pedra', p, (0, -1.12, -.08), ch=.03); bloco('pi2', 6.6, .10, .34, 'pedra2', p, (0, .60, .15), ch=.02)
+    r = random.Random(5)
+    for i in range(70): bloco('pi3', r.uniform(.015, .04), r.uniform(.015, .04), .004, 'pedra2', p, (r.uniform(-1.3, 1.3), r.uniform(-2.8, .4), .0005), (0, 0, r.uniform(0, 3)), ch=0)
+    t = vazio('torneira', p, (.30, .30, 0)); aneis('to1', [(0, .17, -.17, .17), (.05, .17, -.17, .17), (.09, .09, -.09, .09)], 'metal', t, n=9)
+    fio('to2', [(0, 0, .05), (0, 0, 1.45), (-.05, -.04, 1.66), (-.18, -.10, 1.80), (-.38, -.18, 1.84), (-.57, -.25, 1.76), (-.66, -.29, 1.60), (-.67, -.30, 1.44)], .070, 'metal', t)
+    bola('to3', .085, 'metal', t, (-.67, -.30, 1.44), (1, 1, .7)); bloco('to4', .30, .06, .06, 'metal', t, (.18, -.02, .34), (0, -.35, 0), ch=.02); return p
 
 
 def detergente(loc=(0, 0, 0), esc=1.):

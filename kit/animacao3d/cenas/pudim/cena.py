@@ -31,7 +31,7 @@ RO = .55                     # a fatia fica de viés no prato, para a lâmina ap
 
 def monta():
     materiais(); materiais_casa(); cozinha(); luzes(); camera()
-    O.update(V=valdir(), B=bel(), C=cida(), FG=Formiga(), pr=prato(PE), es=esponja(), de=detergente(), pa=prancheta(), fa=faca(), co=colher(), lu=lupa(), ca=caneta(), pi=pinca(), re=regua(), go=gota('gota', 'gota'))
+    O.update(V=valdir(), B=bel(), C=cida(), FG=Formiga(), pr=prato(PE), es=esponja(), de=detergente(), pi_=pia(), pa=prancheta(), fa=faca(), co=colher(), lu=lupa(), ca=caneta(), pi=pinca(), re=regua(), go=gota('gota', 'gota'))
     O['m1'] = fatia('m1', .42); O['m2'] = fatia('m2', .42); O['q1'] = fatia('q1', .24); O['q2'] = fatia('q2', .24); O['r1'] = fatia('r1', .16, None, 2, 2); O['r2'] = fatia('r2', .16, None, 2, 2)
     O['far'] = vazio('far'); bloco('fa1', .085, .08, .075, 'pudim', O['far'], (0, 0, .037), (0, 0, .4), .9, .012); bloco('fa2', .080, .074, .018, 'caramelo', O['far'], (0, 0, .080), (0, 0, .4), 1, .004)
     O['far2'] = vazio('far2'); bloco('fb1', .045, .045, .045, 'pudim', O['far2'], (0, 0, 0), (.3, .2, .4), .9, .008); bloco('fb2', .042, .042, .012, 'caramelo', O['far2'], (.006, .007, .027), (.3, .2, .4), 1, .003)
@@ -55,6 +55,8 @@ def palp(base, t, *mom):
 
 def mostra(*nomes):
     O['pr'].location = PE
+    for o in bpy.data.objects:                                                   # na pia não há mesa
+        if o.type == 'MESH' and o.name.split('.')[0] in ('mesa', 'tabua'): esconde(o, 'pi_' in nomes)
     for k, o in O.items():
         sim = k not in nomes
         if hasattr(o, 'some'): o.some(sim)
@@ -177,14 +179,14 @@ def pinga(t, t0, t1, chao=.02, k=.85):
 
 
 def esponja_(t):
-    mostra('es', 'de', 'go', 'poca'); luz(key=430, fill=260, rim=1300, rim2=900, mesa=120, amb=.08); O['es'].location = (.02, -1.2, 0); O['es'].rotation_euler = (0, 0, -.98); O['es'].scale = (1.7,) * 3; O['de'].location = (.78, -.35, 0); O['de'].scale = (1.5,) * 3
+    mostra('es', 'de', 'go', 'poca', 'pi_'); luz(key=430, fill=260, rim=1300, rim2=900, mesa=120, amb=.08); O['es'].location = (.02, -1.2, 0); O['es'].rotation_euler = (0, 0, -.98); O['es'].scale = (1.7,) * 3; O['de'].location = (.86, -.45, 0); O['de'].scale = (1.5,) * 3
     pinga(t, 6.10, 6.55, k=.6)
 
 
 def trio_(t):
-    mostra('V', 'B', 'C', 'pr', 'm1', 'es', 'co', 'pa', 'fa'); luz(); poe(O['fa'], eixos((.20, -.88, .03), (-.75, -.62, 0), (.6, -.8, 0))); V, B, C = O['V'], O['B'], O['C']
-    O['es'].location = (.72, -1.62, 0); O['es'].rotation_euler = (0, 0, -.95); O['es'].scale = (.95,) * 3; O['pr'].location = (-.36, -1.45, 0); arruma(O['m1'], (-.36, -1.45, .05), RO, -.21, .035, -.03); O['m1'].scale = (1,) * 3
-    def vira(t, a): return K(t, (8.02 + a, 0), (8.30 + a, 1, 's'))              # da esponja para o prato, um atrás do outro
+    mostra('V', 'B', 'C', 'pr', 'm1', 'co', 'pa', 'fa'); luz(); poe(O['fa'], eixos((.20, -.88, .03), (-.75, -.62, 0), (.6, -.8, 0))); V, B, C = O['V'], O['B'], O['C']
+    O['pr'].location = (-.36, -1.45, 0); arruma(O['m1'], (-.36, -1.45, .05), RO, -.21, .035, -.03); O['m1'].scale = (1,) * 3
+    def vira(t, a): return K(t, (8.02 + a, 0), (8.30 + a, 1, 's'))              # da pia, fora do quadro, para o prato, um atrás do outro
     v1, v2, v3 = vida(t, 1), vida(t, 2), vida(t, 3)
     a = vira(t, .0); ol = lambda f, p, x: tuple(m + (n - m) * K(x, (0, 0), (.7, 1)) for m, n in zip(f, p))
     V.pose((-.06, .90, 1.86), (.10, 0, .04), (.20, 0, lerp(.42, -.10, a) + v3[0]), ombros=(0, .04), olhar=ol((.55, -.50), (-.10, -.80), a), palp=palp(.34, t, 8.10), sobr=(.02, -.26), repouso=(.52, .03, -.24), solto=(0, mola(t, 8.2, .2, 11, 2.5), 0))
@@ -311,7 +313,7 @@ def gentil_(t):
 
 
 def fim_(t):
-    mostra('es', 'FG', 'go', 'poca'); luz(key=420, fill=260, rim=1200, rim2=900, mesa=60, amb=.14); G = O['FG']; O['es'].location = (.36, -.45, 0); O['es'].rotation_euler = (0, 0, -.98); O['es'].scale = (2.35,) * 3
+    mostra('es', 'FG', 'go', 'poca', 'pi_'); luz(key=420, fill=260, rim=1200, rim2=900, mesa=60, amb=.14); G = O['FG']; O['es'].location = (.36, -.45, 0); O['es'].rotation_euler = (0, 0, -.98); O['es'].scale = (2.35,) * 3
     # olha a esponja lá em cima, a gota cai, o farelo escorrega, e ela encara a câmera
     s = K(t, (23.25, 0), (23.62, 1), (24.26, 1), (24.42, 0)); cam = K(t, (24.26, 0), (24.42, 1, 'b')); G.anda((-.12, -2.05, .02 * bate(t, 24.26, .18)), K(t, (23.05, .85), (23.25, .85), (23.62, 1.15), (24.26, 1.15), (24.42, .12, 'b')), .50, .1, cabeca=-.24 * s, olhar=(.40 * s, .85 * s - .05 * cam),
         antena=(K(t, (23.5, 0), (23.8, .5), (24.4, .5), (24.6, -.35)), K(t, (23.5, 0), (23.8, .55), (24.45, .55), (24.7, -.4))), palp=palp(K(t, (23.2, .15), (23.6, 0), (24.4, .0), (24.7, .10)), t, 23.28, 24.27), repouso=(K(t, (23.25, .7), (23.7, .42), (24.42, .55)), K(t, (23.25, .04), (23.7, .22), (24.26, .22), (24.42, .03)), K(t, (23.25, .2), (23.7, -.4), (24.42, -.5))))
