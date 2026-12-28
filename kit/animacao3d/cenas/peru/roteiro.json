@@ -1,0 +1,266 @@
+{
+ "titulo": "Dentro da geladeira, episódio 1: Boa noite, peru",
+ "fim": 14.1,
+ "falas": {
+  "t1": {
+   "inicio": 0.03,
+   "arquivo": "1_travessa_boa_noite",
+   "voz": "RFgLCblpOzr6uL1vxGRk",
+   "texto": "[charming radio announcer, velvety] Boa noite. Eu sou o escondidinho."
+  },
+  "c1": {
+   "inicio": 2.75,
+   "arquivo": "2_cebola_ontem",
+   "voz": "RGbeQtiShYRDVCrd9b9w",
+   "texto": "[tired, grumpy] Ontem você era sanduíche. Anteontem, salpicão."
+  },
+  "t2": {
+   "inicio": 6.8,
+   "arquivo": "3_travessa_outra",
+   "voz": "RFgLCblpOzr6uL1vxGRk",
+   "texto": "[nervous, keeping the radio voice] Deve ser outra pessoa."
+  },
+  "l1": {
+   "inicio": 9.62,
+   "arquivo": "4_leites_peru",
+   "voz": "oSHjab50V5OS5WLcJC5j",
+   "texto": "[deadpan, flat] Boa noite, peru.",
+   "lufs": -17
+  },
+  "t3": {
+   "inicio": 11.55,
+   "arquivo": "5_travessa_risoto",
+   "voz": "RFgLCblpOzr6uL1vxGRk",
+   "texto": "[sighs, resigned] Amanhã eu sou risoto."
+  }
+ },
+ "tomadas": [
+  [
+   "trav1",
+   0,
+   2.65
+  ],
+  [
+   "ceb",
+   2.65,
+   6.35
+  ],
+  [
+   "trav2",
+   6.35,
+   8.5
+  ],
+  [
+   "geral",
+   8.5,
+   9.55
+  ],
+  [
+   "leites",
+   9.55,
+   11.15
+  ],
+  [
+   "trav3",
+   11.15,
+   14.1
+  ]
+ ],
+ "camera2d": {
+  "trav1": {
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "centro": [
+    0.5,
+    0.62
+   ]
+  },
+  "ceb": {
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "centro": [
+    0.35,
+    0.6
+   ]
+  },
+  "trav2": {
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "centro": [
+    0.5,
+    0.62
+   ],
+   "entrada": [
+    0.1,
+    0.18
+   ]
+  },
+  "geral": {
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  "leites": {
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "centro": [
+    0.5,
+    0.5
+   ]
+  },
+  "trav3": {
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "centro": [
+    0.5,
+    0.62
+   ]
+  }
+ },
+ "cores": {
+  "trav": [
+   255,
+   206,
+   110
+  ],
+  "cebola": [
+   240,
+   150,
+   205
+  ],
+  "velho": [
+   225,
+   222,
+   205
+  ]
+ },
+ "legendas": [
+  [
+   "t1",
+   "trav",
+   [
+    "Boa",
+    "noite."
+   ]
+  ],
+  [
+   "t1",
+   "trav",
+   [
+    "Eu",
+    "sou",
+    "o",
+    "escondidinho."
+   ]
+  ],
+  [
+   "c1",
+   "cebola",
+   [
+    "Ontem",
+    "você",
+    "era",
+    "sanduíche."
+   ]
+  ],
+  [
+   "c1",
+   "cebola",
+   [
+    "Anteontem,",
+    "salpicão."
+   ]
+  ],
+  [
+   "t2",
+   "trav",
+   [
+    "Deve",
+    "ser",
+    "outra",
+    "pessoa."
+   ]
+  ],
+  [
+   "l1",
+   "velho",
+   [
+    "Boa",
+    "noite,",
+    "peru."
+   ]
+  ],
+  [
+   "t3",
+   "trav",
+   [
+    "Amanhã",
+    "eu",
+    "sou"
+   ]
+  ],
+  [
+   "t3",
+   "trav",
+   [
+    "risoto."
+   ]
+  ]
+ ],
+ "legenda_y": {
+  "t1": 354
+ },
+ "cartelas": [
+  {
+   "tipo": "papel",
+   "serie": "DENTRO DA GELADEIRA",
+   "linhas": [
+    "Peru da ceia, dia 5"
+   ],
+   "de": -1,
+   "ate": 2.4,
+   "x": 540,
+   "y": 300,
+   "tam": 96,
+   "giro": 0
+  }
+ ],
+ "efeitos": [
+  [
+   "desliza",
+   6.38,
+   0
+  ],
+  [
+   "desliza2",
+   8.14,
+   -3
+  ],
+  [
+   "ploc",
+   11.38,
+   2
+  ],
+  [
+   "zumbido",
+   2.6,
+   -14
+  ]
+ ],
+ "musica": [
+  "musica",
+  0,
+  -7
+ ]
+}

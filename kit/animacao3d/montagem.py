@@ -2,6 +2,7 @@
 
 Uso: python3 montagem.py cenas/<peça> <pasta dos quadros> <saida.mp4> [fps dos quadros, padrão 24]
      python3 montagem.py cenas/<peça> <pasta dos quadros> - <fps> quadros t1,t2,...     -> <peça>/conf_XX.XX.jpg, para olhar antes de montar
+     PASSO=2 python3 montagem.py ...  quando a pasta é um rascunho gravado com o mesmo PASSO
 Lê <peça>/roteiro.json (formato no README). Os quadros gravados podem ter menos de 30 por segundo: os intermediários são
 calculados por fluxo óptico. Funciona bem em cena de fala; em movimento rápido, grave o trecho a 24 e ponha os extras em <pasta>_24/.
 """
@@ -26,14 +27,16 @@ for fala, quem, pal in R.get('legendas', []):
         w = ws[k]; k += 1
         assert w['text'] == p, f'legenda diferente da fala {fala}: {p} / {w["text"]}'
         it.append((p, ini + w['start'], ini + w['end']))
-    pos[fala] = k; blocos.append([it, tuple(R['cores'][quem]), it[0][1] - .05, it[-1][2] + .18])
+    pos[fala] = k; blocos.append([it, tuple(R['cores'][quem]), it[0][1] - .05, it[-1][2] + .18, R.get('legenda_y', {}).get(fala, 262)])
 for i in range(len(blocos) - 1):
     blocos[i][3] = min(blocos[i][3] + .25, blocos[i + 1][2])
+for b in blocos:                                                                 # a legenda não passa para a tomada seguinte
+    b[3] = min([b[3]] + [c for _, _, c in TOM if b[0][-1][2] - .03 <= c < b[3]])
 F = {s: ImageFont.truetype(f'{KIT}/fontes/lilita.ttf', s) for s in range(60, 140, 2)}
 
 
 def legenda(img, t):
-    for it, cor, a, b in blocos:
+    for it, cor, a, b, y0 in blocos:
         if not (a <= t < b): continue
         tam = 104 if len(it) <= 2 else 92
         f = F[tam]; esp = f.getlength(' ') * 1.35 + 4; linhas = [[]]; lar = 0
@@ -51,21 +54,23 @@ def legenda(img, t):
                     d.text((x - dx, y - (s - tam) / 2), p, font=g, fill=c + (255,), stroke_width=9, stroke_fill=(14, 12, 24, 255))
                 x += w + esp
             y += tam * 1.08
-        c = np.asarray(cam).astype(np.float32); al = c[..., 3:] / 255; y0 = 262
+        c = np.asarray(cam).astype(np.float32); al = c[..., 3:] / 255
         reg = img[y0:y0 + 420].astype(np.float32); img[y0:y0 + 420] = (reg * (1 - al) + c[..., 2::-1] * al).astype(np.uint8)
     return img
 
 
 # ---------------------------------------------------------------- etiqueta e carimbo na tela
-def cartela(tipo, linhas, tam, giro):
+def cartela(tipo, linhas, tam, giro, serie=''):
     """papel: etiqueta clara com faixa vermelha; carimbo: letras e moldura vermelhas, falhadas."""
     f = ImageFont.truetype(f'{KIT}/fontes/baloo.ttf', tam)
-    lw = max(f.getlength(x) for x in linhas); w, h = int(lw + tam * 1.1), int(tam * 1.06 * len(linhas) + tam * .62); c = Image.new('RGBA', (w + 60, h + 60), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    lw = max(f.getlength(x) for x in linhas); w, h = int(lw + tam * 1.1), int(tam * 1.06 * len(linhas) + tam * (.78 if serie else .62)); c = Image.new('RGBA', (w + 60, h + 60), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
     if tipo == 'papel':
-        d.rounded_rectangle((36, 40, w + 36, h + 40), 16, fill=(10, 20, 30, 90)); d.rounded_rectangle((28, 28, w + 28, h + 28), 16, fill=(250, 245, 232, 255)); d.rounded_rectangle((28, 28, w + 28, 28 + tam * .30), 16, fill=(205, 58, 50, 255)); d.rectangle((28, 28 + tam * .16, w + 28, 28 + tam * .30), fill=(205, 58, 50, 255)); cor, y0 = (38, 36, 46, 255), 28 + tam * .30
+        d.rounded_rectangle((36, 40, w + 36, h + 40), 16, fill=(10, 20, 30, 90)); d.rounded_rectangle((28, 28, w + 28, h + 28), 16, fill=(250, 245, 232, 255)); fx = tam * (.48 if serie else .30); d.rounded_rectangle((28, 28, w + 28, 28 + fx), 16, fill=(205, 58, 50, 255)); d.rectangle((28, 28 + fx / 2, w + 28, 28 + fx), fill=(205, 58, 50, 255)); cor, y0 = (38, 36, 46, 255), 28 + tam * .30 + (tam * .16 if serie else 0)
     else:
         cor, y0 = (214, 36, 34, 255), 28 + tam * .12
         d.rounded_rectangle((32, 32, w + 24, h + 24), 20, outline=cor, width=max(6, tam // 11)); d.rounded_rectangle((32 + tam // 5, 32 + tam // 5, w + 24 - tam // 5, h + 24 - tam // 5), 12, outline=cor, width=max(3, tam // 28))
+    if serie:                                                                    # nome da série, pequeno, dentro da faixa
+        g = ImageFont.truetype(f'{KIT}/fontes/baloo.ttf', int(tam * .36)); d.text((28 + w / 2, 28 + fx * .52), serie, font=g, fill=(255, 250, 238, 255), anchor='mm')
     for i, x in enumerate(linhas): d.text((28 + (w - f.getlength(x)) / 2, y0 + i * tam * 1.06 - (tam * .08 if tipo == 'papel' else -tam * .02)), x, font=f, fill=cor)
     if tipo != 'papel':                                                          # falhas da tinta
         a = np.asarray(c).copy(); r = np.random.default_rng(4); g = cv2.GaussianBlur(r.random(a.shape[:2]).astype(np.float32), (0, 0), 1.6); g2 = cv2.GaussianBlur(r.random(a.shape[:2]).astype(np.float32), (0, 0), 22)
@@ -73,7 +78,7 @@ def cartela(tipo, linhas, tam, giro):
     return np.asarray(c.rotate(giro, Image.BICUBIC, expand=True))
 
 
-CART = [(e, cartela(e['tipo'], e['linhas'], e.get('tam', 96), e.get('giro', 0))) for e in R.get('cartelas', [])]
+CART = [(e, cartela(e['tipo'], e['linhas'], e.get('tam', 96), e.get('giro', 0), e.get('serie', ''))) for e in R.get('cartelas', [])]
 
 
 def cartelas(img, t):
@@ -88,7 +93,7 @@ def cartelas(img, t):
 
 
 # ---------------------------------------------------------------- quadros gravados e intermediários
-LINHA = sorted([(q / FPS_IN, f'{PASTA}/f_{q:04d}.png') for q in range(int(FIM * FPS_IN + 1e-6))] +
+LINHA = sorted([(q / FPS_IN, f'{PASTA}/f_{q:04d}.png') for q in range(0, int(FIM * FPS_IN + 1e-6), int(os.environ.get('PASSO', 1)))] +
                [(int(f[-8:-4]) / 24, f) for f in glob.glob(f'{PASTA}_24/f_*.png')])
 TEMPOS = [x[0] for x in LINHA]
 DIS = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); pares, cache, vig = {}, {}, None

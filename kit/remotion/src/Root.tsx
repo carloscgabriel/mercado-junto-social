@@ -17,6 +17,7 @@ import {Slide, SLIDES} from './Carousel';
 import {Poster} from './Poster';
 import {Esquete, ESQUETES, esqueteFrames} from './Esquete';
 import {ListaMemeSlide, ListaSlide} from './ListaMeme';
+import {Conversa, CONVERSAS, conversaFrames} from './Conversa';
 import listas from './listas.gen.json';
 const LISTAS = listas as unknown as Record<string, {slides: ListaSlide[]}>;
 
@@ -56,6 +57,10 @@ export const Root: React.FC = () => (
     )))}
     {Object.keys(ESQUETES).map((id) => (
       <Composition key={'e' + id} id={`esquete-${id}`} component={Esquete} durationInFrames={esqueteFrames(ESQUETES[id])} fps={30}
+        width={1080} height={1920} defaultProps={{id}} />
+    ))}
+    {Object.keys(CONVERSAS).map((id) => (
+      <Composition key={'k' + id} id={`conversa-${id}`} component={Conversa} durationInFrames={conversaFrames(CONVERSAS[id])} fps={30}
         width={1080} height={1920} defaultProps={{id}} />
     ))}
     <Still id="capa-facebook" component={CapaFacebook} width={1640} height={624} />

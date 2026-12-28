@@ -1,0 +1,153 @@
+{
+ "tipo": "conversa",
+ "id": "dia31",
+ "titulo_peca": "Dia 31, no grupo da casa",
+ "fim": 14.9,
+ "titulo": [
+  "Perguntou do mercado.",
+  "Ninguém respondeu."
+ ],
+ "grupo": "Moradores (OFICIAL)",
+ "data": "31 DE DEZEMBRO",
+ "pessoas": {
+  "valdir": {
+   "nome": "Valdir",
+   "cor": "#bcdcf2",
+   "foto": "elenco/valdir.png",
+   "dono": true
+  },
+  "bel": {
+   "nome": "Bel",
+   "cor": "#e2d2f4",
+   "foto": "elenco/bel.png"
+  },
+  "cida": {
+   "nome": "Cida",
+   "cor": "#f8dfa0",
+   "foto": "elenco/cida.png"
+  }
+ },
+ "itens": [
+  {
+   "t": -1,
+   "tipo": "aviso",
+   "texto": "Valdir saiu do grupo",
+   "folga": 92
+  },
+  {
+   "t": -1,
+   "tipo": "aviso",
+   "texto": "Cida adicionou Valdir"
+  },
+  {
+   "t": -1,
+   "tipo": "msg",
+   "quem": "valdir",
+   "texto": "Prezados,\nestou no mercado.\nAlguém precisa\nde algo?"
+  },
+  {
+   "t": -1,
+   "tipo": "visto",
+   "texto": "Visto por Bel e Cida"
+  },
+  {
+   "t": 1.9,
+   "tipo": "msg",
+   "quem": "valdir",
+   "texto": "Estou no caixa."
+  },
+  {
+   "t": 2.4,
+   "tipo": "visto",
+   "texto": "Visto por Bel e Cida"
+  },
+  {
+   "t": 4.2,
+   "tipo": "msg",
+   "quem": "valdir",
+   "texto": "Última chamada."
+  },
+  {
+   "t": 4.7,
+   "tipo": "visto",
+   "texto": "Visto por Bel e Cida"
+  },
+  {
+   "t": 6.9,
+   "tipo": "msg",
+   "quem": "valdir",
+   "texto": "Cheguei em casa."
+  },
+  {
+   "t": 8.3,
+   "tipo": "msg",
+   "quem": "bel",
+   "texto": "ainda tá no mercado?"
+  },
+  {
+   "t": 8.9,
+   "tipo": "msg",
+   "quem": "cida",
+   "texto": "traz gelo"
+  },
+  {
+   "t": 9.3,
+   "tipo": "msg",
+   "quem": "bel",
+   "texto": "leite"
+  },
+  {
+   "t": 9.7,
+   "tipo": "msg",
+   "quem": "cida",
+   "texto": "MUITO gelo"
+  },
+  {
+   "t": 10.15,
+   "tipo": "msg",
+   "quem": "bel",
+   "texto": "e papel higiênico"
+  },
+  {
+   "t": 10.6,
+   "tipo": "msg",
+   "quem": "cida",
+   "texto": "urgente"
+  },
+  {
+   "t": 12.4,
+   "tipo": "aviso",
+   "texto": "Valdir saiu do grupo",
+   "folga": 92
+  },
+  {
+   "t": 13.1,
+   "tipo": "aviso",
+   "texto": "Cida adicionou Valdir"
+  },
+  {
+   "t": 13.75,
+   "tipo": "msg",
+   "quem": "valdir",
+   "texto": "Prezados,\nestou no mercado.\nAlguém precisa\nde algo?"
+  },
+  {
+   "t": 14.3,
+   "tipo": "visto",
+   "texto": "Visto por Bel e Cida"
+  }
+ ],
+ "digitando": [
+  {
+   "de": 5.2,
+   "ate": 6.2,
+   "texto": "Bel está digitando…"
+  },
+  {
+   "de": 7.05,
+   "ate": 8.3,
+   "texto": "Bel e Cida estão digitando…"
+  }
+ ],
+ "fixada": "Fixada por Valdir: Regimento do grupo (14 páginas)"
+}

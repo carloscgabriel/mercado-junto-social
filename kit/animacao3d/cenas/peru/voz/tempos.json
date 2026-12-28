@@ -1,0 +1,142 @@
+{
+ "1_travessa_boa_noite": {
+  "dur": 2.73,
+  "words": [
+   {
+    "text": "Boa",
+    "start": 0.02,
+    "end": 0.26
+   },
+   {
+    "text": "noite.",
+    "start": 0.3,
+    "end": 0.92
+   },
+   {
+    "text": "Eu",
+    "start": 1.1,
+    "end": 1.22
+   },
+   {
+    "text": "sou",
+    "start": 1.24,
+    "end": 1.52
+   },
+   {
+    "text": "o",
+    "start": 1.54,
+    "end": 1.62
+   },
+   {
+    "text": "escondidinho.",
+    "start": 1.64,
+    "end": 2.58
+   }
+  ]
+ },
+ "2_cebola_ontem": {
+  "dur": 3.64,
+  "words": [
+   {
+    "text": "Ontem",
+    "start": 0.02,
+    "end": 0.42
+   },
+   {
+    "text": "você",
+    "start": 0.42,
+    "end": 0.74
+   },
+   {
+    "text": "era",
+    "start": 0.74,
+    "end": 0.92
+   },
+   {
+    "text": "sanduíche.",
+    "start": 0.94,
+    "end": 1.74
+   },
+   {
+    "text": "Anteontem,",
+    "start": 1.9,
+    "end": 2.72
+   },
+   {
+    "text": "salpicão.",
+    "start": 2.8,
+    "end": 3.52
+   }
+  ]
+ },
+ "3_travessa_outra": {
+  "dur": 1.76,
+  "words": [
+   {
+    "text": "Deve",
+    "start": 0.2,
+    "end": 0.46
+   },
+   {
+    "text": "ser",
+    "start": 0.46,
+    "end": 0.7
+   },
+   {
+    "text": "outra",
+    "start": 0.7,
+    "end": 0.92
+   },
+   {
+    "text": "pessoa.",
+    "start": 0.92,
+    "end": 1.5
+   }
+  ]
+ },
+ "4_leites_peru": {
+  "dur": 1.74,
+  "words": [
+   {
+    "text": "Boa",
+    "start": 0.04,
+    "end": 0.3
+   },
+   {
+    "text": "noite,",
+    "start": 0.32,
+    "end": 0.74
+   },
+   {
+    "text": "peru.",
+    "start": 0.98,
+    "end": 1.44
+   }
+  ]
+ },
+ "5_travessa_risoto": {
+  "dur": 2.48,
+  "words": [
+   {
+    "text": "Amanhã",
+    "start": 0.58,
+    "end": 1.2
+   },
+   {
+    "text": "eu",
+    "start": 1.22,
+    "end": 1.38
+   },
+   {
+    "text": "sou",
+    "start": 1.4,
+    "end": 1.56
+   },
+   {
+    "text": "risoto.",
+    "start": 1.58,
+    "end": 2.34
+   }
+  ]
+ }
+}
